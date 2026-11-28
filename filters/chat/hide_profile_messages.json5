@@ -1,0 +1,11 @@
+{
+	name: "Hide Profile Messages",
+	description: "Hides the various messages sent saying which profile you're on",
+	when: {
+		type: "any",
+		conditions: [
+			{type: "regex", matches: "^You are playing on profile: [A-Za-z]+(?: \\(Co-op\\))?$"},
+			{type: "regex", matches: "^§e§lCLICK THIS TO SUGGEST IT IN CHAT §7§l\\[(?:NO )?DASHES]$"},
+		],
+	},
+}

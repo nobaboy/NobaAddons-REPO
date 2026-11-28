@@ -4,13 +4,15 @@
 	when: {
 		type: "any",
 		conditions: [
+			// yes. there are two separate sets of sounds.
 			{
 				type: "all",
 				conditions: [
 					{
 						type: "any",
 						conditions: [
-							{type: "island", island: "galatea"},
+							// some that only play on the proper Galatea islands from tree gifts...
+							{type: "island", island: "galatea"}, // TODO rename to moonglade_marsh when the mod supports it
 							{type: "island", island: "torrhus_canyon"},
 						],
 					},
@@ -23,13 +25,14 @@
 								conditions: [
 									{type: "sound", id: "minecraft:entity.item.pickup"},
 									{type: "volume", volume: 0.5},
-									// matching pitch is mostly pointless as it has a massive range (0.4~2.25 or so)
+									// matching pitch is mostly pointless as it has a massive range (roughly 0.4~2.25 or so)
 								],
 							},
 						],
 					},
 				],
 			},
+			// ... and others that only play on Moonglade Marsh and The Park.
 			{
 				type: "all",
 				conditions: [
@@ -37,12 +40,13 @@
 						type: "any",
 						conditions: [
 							{type: "island", island: "the_park"},
-							{type: "island", island: "galatea"},
+							{type: "island", island: "galatea"}, // TODO rename to moonglade_marsh when the mod supports it
 						],
 					},
 					{
 						type: "any",
 						conditions: [
+							// why? who knows. hypixel is nothing but consistent after all.
 							{"type": "sound", "id": "minecraft:entity.creaking.spawn"},
 							{"type": "sound", "id": "minecraft:entity.creaking.death"},
 						],

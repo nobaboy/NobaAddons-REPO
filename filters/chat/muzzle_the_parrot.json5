@@ -1,9 +1,10 @@
 {
+	// this file engages in what some would call "environmental storytelling"
 	name: "Mute Parrot Pet",
 	description: "Mutes the Parrot pet's repeated messages, which bypass /block for whatever reason",
 	when: {
 		type: "regex",
-		regex: "^(?:\\[[A-Z+]+] )?\\w+'s Parrot:",
+		matches: "^(?:\\[[A-Z+]+] )?\\w+'s Parrot:",
 		partialMatch: true,
 	},
 }

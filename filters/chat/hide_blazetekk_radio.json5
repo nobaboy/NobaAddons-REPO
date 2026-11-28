@@ -4,9 +4,9 @@
 	when: {
 		type: "any",
 		conditions: [
-			{type: "equals", expected: "Your radio is weak. Find another enjoyer to boost it."},
-			{type: "equals", expected: "Your radio signal is strong!"},
-			{type: "equals", expected: "Your radio lost signal. There's too many enjoyers on this channel."},
+			{type: "equals", matches: "Your radio is weak. Find another enjoyer to boost it."},
+			{type: "equals", matches: "Your radio signal is strong!"},
+			{type: "equals", matches: "Your radio lost signal. There's too many enjoyers on this channel."},
 		],
 	},
 }

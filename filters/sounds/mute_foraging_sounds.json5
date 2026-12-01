@@ -1,6 +1,16 @@
 {
-	name: "Mute Tree Chopping",
-	description: "Mutes the sounds played while chopping down a tree on The Park and Galatea",
+	name: {
+		translate: "noba.filters.repo.sound.tree_chopping",
+		fallback: "Mute Tree Chopping",
+	},
+	description: {
+		translate: "noba.filters.repo.sound.tree_chopping.description",
+		fallback: "Mutes the sounds played while chopping down a tree on %1$s and %2$s",
+		with: [
+			[{text: "\uE067", color: "gray"}, " ", {text: "The Park", color: "green"}],
+			[{text: "\uE067", color: "gray"}, " ", {text: "Galatea", color: "aqua"}],
+		]
+	},
 	when: {
 		type: "any",
 		conditions: [

@@ -205,7 +205,7 @@
 	},
 
 	fishing: {
-		timer: "^(?:\\d+\\.\\d+|!{3})$",
+		timer: "^\\d+\\.\\d+|!{3}$",
 
 		catch: {
 			double_hook: "^It's a Double Hook!(?: Woot woot!)?$",

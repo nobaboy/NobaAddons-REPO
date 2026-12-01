@@ -1,6 +1,15 @@
 {
-	name: "Mute Composter",
-	description: "Mutes the Composter on the Garden",
+	name: {
+		translate: "noba.filters.repo.sound.mute_composter",
+		fallback: "Mute Composter",
+	},
+	description: {
+		translate: "noba.filters.repo.sound.mute_composter.description",
+		fallback: "Mutes the Composter on the %1$s",
+		with: [
+			[{text: "\uE067", color: "gray"}, " ", {text: "Garden", color: "green"}],
+		],
+	},
 	when: {
 		type: "all",
 		conditions: [

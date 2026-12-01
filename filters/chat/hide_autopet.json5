@@ -1,6 +1,12 @@
 {
-	name: "Hide Autopet",
-	description: "Hides messages from Autopet spawning a pet",
+	name: {
+		translate: "noba.filters.repo.chat.hide_autopet",
+		fallback: "Hide Autopet",
+	},
+	description: {
+		translate: "noba.filters.repo.chat.hide_autopet.description",
+		fallback: "Hides messages from Autopet spawning a pet",
+	},
 	when: {
 		type: "regex",
 		// TODO add a way to reference a regex handle?

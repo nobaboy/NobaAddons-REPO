@@ -1,7 +1,13 @@
 {
-	// this file engages in what some would call "environmental storytelling"
-	name: "Mute Parrot Pet",
-	description: "Mutes the Parrot pet's repeated messages, which bypass /block for whatever reason",
+	// this filter engages in what some would call "environmental storytelling"
+	name: {
+		translate: "noba.filters.repo.chat.muzzle_the_parrot",
+		fallback: "Hide Parrot Pet Repeated Messages",
+	},
+	description: {
+		translate: "noba.filters.repo.chat.muzzle_the_parrot.description",
+		fallback: "Mutes the Parrot pet's repeated messages, which bypass /block for whatever reason",
+	},
 	when: {
 		type: "regex",
 		matches: "^(?:\\[[A-Z+]+] )?\\w+'s Parrot:",

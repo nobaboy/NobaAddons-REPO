@@ -1,13 +1,19 @@
 {
-	name: "Hide Tip Messages",
-	description: "Hides messages from /tip",
+	name: {
+		translate: "noba.filters.repo.chat.hide_tips",
+		fallback: "Hide Tip Messages",
+	},
+	description: {
+		translate: "noba.filters.repo.chat.hide_tips.description",
+		fallback: "Hides messages from /tip",
+	},
 	in: "HYPIXEL",
 	when: {
 		type: "any",
 		conditions: [
-			{type: "regex", matches: "^You tipped \\d+ players? in \\d+ (?:different )?games?!$"},
-			{type: "regex", matches: "^You were tipped by \\d+ players? in the last minute!$"},
-			{type: "regex", matches: "^You've already tipped someone in the past hour in [A-Za-z ]+! Wait a bit and try again!$"},
+			{type: "regex",  matches: "^You tipped \\d+ players? in \\d+ (?:different )?games?!$"},
+			{type: "regex",  matches: "^You were tipped by \\d+ players? in the last minute!$"},
+			{type: "regex",  matches: "^You've already tipped someone in the past hour in [A-Za-z ]+! Wait a bit and try again!$"},
 			{type: "equals", matches: "That player is not online, try another user!"},
 			{type: "equals", matches: "No one has a network booster active right now! Try again later."},
 			{type: "equals", matches: "Slow down! You can only use /tip every few seconds."},

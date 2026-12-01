@@ -1,6 +1,12 @@
 {
-	name: "Mute Wither Skull Abilities",
-	description: "Mutes the wither skull from the Dreadlord Sword and Soulstealer Bow abilities, including the Dungeon mobs that use them",
+	name: {
+		translate: "noba.filters.repo.sound.mute_wither_skull_abilities",
+		fallback: "Mute Wither Skull Abilities",
+	},
+	description: {
+		translate: "noba.filters.repo.sound.mute_wither_skull_abilities.description",
+		fallback: "Mutes the wither skull from the Dreadlord Sword and Soulstealer Bow abilities, including the Dungeon mobs that use them",
+	},
 	when: {
 		type: "any",
 		conditions: [

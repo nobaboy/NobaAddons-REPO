@@ -1,6 +1,12 @@
 {
-	name: "Mute Killer Spring",
-	description: "Mutes the Composter on the Garden",
+	name: {
+		translate: "noba.filters.repo.sound.killer_spring",
+		fallback: "Mute Killer Spring",
+	},
+	description: {
+		translate: "noba.filters.repo.sound.killer_spring.description",
+		fallback: "Mutes Vampire slayer's Killer Spring ability",
+	},
 	when: {
 		type: "all",
 		conditions: [

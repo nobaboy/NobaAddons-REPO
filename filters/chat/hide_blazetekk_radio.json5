@@ -1,6 +1,12 @@
 {
-	name: "Hide Blazetekk Radio",
-	description: "Hides messages from the Blazetekk Radio about nearby players",
+	name: {
+		translate: "noba.filters.repo.chat.hide_blazetekk_radio",
+		fallback: "Hide Blazetekk Radio",
+	},
+	description: {
+		translate: "noba.filters.repo.chat.hide_blazetekk_radio.description",
+		fallback: "Hides messages from the Blazetekk Radio about nearby players",
+	},
 	when: {
 		type: "any",
 		conditions: [

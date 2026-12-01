@@ -1,0 +1,26 @@
+{
+	name: {
+		translate: "noba.filters.repo.sound.mute_reindrake",
+		fallback: "Mute Reindrake",
+	},
+	description: {
+		translate: "noba.filters.repo.sound.mute_reindrake.description",
+		fallback: "Mutes the sounds played when catching a Reindrake and when it spawns a gift in %1$s",
+		with: [
+			[{text: "\uE067", color: "gray"}, " ", {text: "Jerry's Workshop", color: "white"}],
+		],
+	},
+	when: {
+		type: "all",
+		conditions: [
+			{type: "island", island: "jerrys_workshop"},
+			{
+				type: "any",
+				conditions: [
+					{type: "sound", id: "minecraft:entity.warden.emerge"}, // played when a reindrake spawns
+					{type: "sound", id: "minecraft:item.totem.use"}, // played when it drops a gift
+				],
+			},
+		],
+	},
+}

@@ -1,0 +1,21 @@
+{
+	name: {
+		translate: "noba.filters.repo.sound.mute_banshee",
+		fallback: "Mute Banshee",
+	},
+	description: {
+		translate: "noba.filters.repo.sound.mute_banshee.description",
+		fallback: "Mutes Banshee sea creatures on the %1$s",
+		with: [
+			[{text: "\uE067", color: "gray"}, " ", {text: "Backwater Bayou", color: "aqua"}],
+		],
+	},
+	when: {
+		type: "all",
+		conditions: [
+			{type: "island", island: "backwater_bayou"},
+			{type: "sound", id: "minecraft:entity.ghast.ambient"},
+			{type: "pitch_range", min: 0.1, max: 0.5},
+		],
+	},
+}

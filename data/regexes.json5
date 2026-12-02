@@ -126,6 +126,7 @@
 
 	pet: {
 		name: "^(?:⭐ )?\\[Lvl (?<level>\\d+)] (?:\\[\\d+✦] )?(?<name>[A-Za-z- ]+)(?: ✦|$)",
+		// any changes to this also need to be reflected in filters/chat/hide_autopet.json5
 		autopet: "^§cAutopet §eequipped your §7\\[Lvl (?<level>\\d+)] (?:§.\\[.*] )?§(?<rarityColor>.)(?<name>[A-Za-z- ]+)(?:§. ✦)?§e! §a§lVIEW RULE$",
 		despawn: "^You despawned your (?<name>[A-Za-z ]+)(?: ✦)?!$",
 	},

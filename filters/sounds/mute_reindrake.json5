@@ -1,7 +1,7 @@
 {
 	name: {
 		translate: "noba.filters.repo.sound.mute_reindrake",
-		fallback: "Mute Reindrake",
+		fallback: "Mute Reindrakes",
 	},
 	description: {
 		translate: "noba.filters.repo.sound.mute_reindrake.description",
@@ -17,8 +17,20 @@
 			{
 				type: "any",
 				conditions: [
-					{type: "sound", id: "minecraft:entity.warden.emerge"}, // played when a reindrake spawns
-					{type: "sound", id: "minecraft:item.totem.use"}, // played when it drops a gift
+					{
+						type: "all",
+						conditions: [
+							{type: "option", id: "mute_spawn", name: "Mute Spawn Sound", default: true},
+							{type: "sound", id: "minecraft:entity.warden.emerge"},
+						],
+					},
+					{
+						type: "all",
+						conditions: [
+							{type: "option", id: "mute_gift", name: "Mute Gift", default: true},
+							{type: "sound", id: "minecraft:item.totem.use"},
+						],
+					},
 				],
 			},
 		],

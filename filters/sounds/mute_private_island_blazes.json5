@@ -1,0 +1,27 @@
+{
+	name: {
+		translate: "noba.filters.repo.sound.mute_private_island_blazes",
+		fallback: "Mute Blazes on Private Island",
+	},
+	description: {
+		translate: "noba.filters.repo.sound.mute_private_island_blazes.description",
+		fallback: "Mutes Blaze mobs on your private island",
+	},
+	when: {
+		type: "all",
+		conditions: [
+			{type: "island", island: "private_island"},
+			{
+				type: "any",
+				conditions: [
+					{type: "sound", id: "minecraft:entity.blaze.ambient"},
+					{type: "sound", id: "minecraft:entity.blaze.hurt"},
+					{type: "sound", id: "minecraft:entity.blaze.death"},
+				],
+			},
+		],
+	},
+	silence: {
+		"minecraft:blaze": {type: "island", island: "private_island"},
+	},
+}

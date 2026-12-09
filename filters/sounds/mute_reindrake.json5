@@ -5,10 +5,24 @@
 	},
 	description: {
 		translate: "noba.filters.repo.sound.mute_reindrake.description",
-		fallback: "Mutes the sounds played when catching a Reindrake and when it spawns a gift in %1$s",
+		fallback: "Mutes various sounds from the Reindrake sea creature on %1$s",
 		with: [
 			[{text: "\uE067", color: "gray"}, " ", {text: "Jerry's Workshop", color: "white"}],
 		],
+	},
+	options: {
+		mute_spawn: {
+			name: "Mute Spawn Sound",
+			default: true,
+		},
+		mute_gift: {
+			name: "Mute Gift Drop",
+			default: true,
+		},
+		mute_death: {
+			name: "Mute Death",
+			default: true,
+		},
 	},
 	when: {
 		type: "all",
@@ -20,17 +34,24 @@
 					{
 						type: "all",
 						conditions: [
-							{type: "option", id: "mute_spawn", name: "Mute Spawn Sound", default: true},
+							{type: "option", id: "mute_spawn"},
 							{type: "sound", id: "minecraft:entity.warden.emerge"},
 						],
 					},
 					{
 						type: "all",
 						conditions: [
-							{type: "option", id: "mute_gift", name: "Mute Gift", default: true},
+							{type: "option", id: "mute_gift"},
 							{type: "sound", id: "minecraft:item.totem.use"},
 						],
 					},
+					{
+						type: "all",
+						conditions: [
+							{type: "option", id: "mute_death"},
+							{type: "sound", id: "minecraft:entity.ender_dragon.death"},
+						],
+					}
 				],
 			},
 		],

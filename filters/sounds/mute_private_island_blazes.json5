@@ -22,6 +22,7 @@
 		],
 	},
 	silence: {
+		// the entities themselves must also be silenced to mute the fire sounds they also play
 		"minecraft:blaze": {type: "island", island: "private_island"},
 	},
 }

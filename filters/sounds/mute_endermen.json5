@@ -1,0 +1,46 @@
+{
+	name: {
+		translate: "noba.filters.repo.sound.mute_endermen",
+		fallback: "Mute Endermen",
+	},
+	description: {
+		translate: "noba.filters.repo.sound.mute_endermen.description",
+		fallback: "Mutes various sounds from Endermen",
+	},
+	options: {
+		stare: {
+			name: "Stare Sound",
+			default: true,
+		},
+		full_mute: {
+			name: "All Sounds",
+		},
+	},
+	when: {
+		type: "any",
+		conditions: [
+			{
+				type: "all",
+				conditions: [
+					{type: "option", id: "stare"},
+					{type: "sound", id: "minecraft:entity.enderman.stare"},
+				]
+			},
+			{
+				type: "all",
+				conditions: [
+					{type: "option", id: "full_mute"},
+					{
+						type: "any",
+						conditions: [
+							{type: "sound", id: "minecraft:entity.enderman.hurt"},
+							{type: "sound", id: "minecraft:entity.enderman.ambient"},
+							{type: "sound", id: "minecraft:entity.enderman.scream"},
+							{type: "sound", id: "minecraft:entity.enderman.hurt"},
+						],
+					},
+				],
+			},
+		],
+	},
+}

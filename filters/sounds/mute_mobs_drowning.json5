@@ -1,0 +1,28 @@
+{
+	name: {
+		translate: "noba.filters.repo.sound.mute_mobs_drowning",
+		fallback: "Mute Mob Drowning/Splashing(?)",
+		// I don't know. This sound plays from wherever the absolute fuck it wants to.
+		// There is no consistency. I've already given up on trying to figure out
+		// what exactly causes this sound, all I know is I want to get rid of it.
+		hover_event: {
+			action: "show_text",
+			value: {
+				translate: "noba.filters.repo.sound.mute_mobs_drowning.hover",
+				fallback: "(it's not clear what exactly causes this sound to play)",
+				color: "gray",
+			},
+		},
+	},
+	description: {
+		translate: "noba.filters.repo.sound.mute_mobs_drowning.description",
+		fallback: "Mutes the sound played whenever a mob drowns (or splashes in water?), such as from Rats in the %1$s.",
+		with: [
+			[{text: "\uE067", color: "gray"}, " ", {text: "Hub", color: "green"}],
+		],
+	},
+	when: {
+		type: "sound",
+		id: "minecraft:entity.hostile.splash",
+	},
+}

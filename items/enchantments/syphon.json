@@ -5,7 +5,6 @@
   "max": 5,
   "good": 3,
   "conflicts": [
-    "life_steal",
     "mana_steal"
   ],
   "applicableTo": [

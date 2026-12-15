@@ -5,8 +5,7 @@
   "max": 5,
   "good": 3,
   "conflicts": [
-    "mana_steal",
-    "syphon"
+    "mana_steal"
   ],
   "applicableTo": [
     "weapons/melee"

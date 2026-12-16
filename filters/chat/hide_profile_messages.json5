@@ -10,8 +10,8 @@
 	when: {
 		type: "any",
 		conditions: [
-			{type: "regex", matches: "^You are playing on profile: [A-Za-z]+(?: \\(Co-op\\))?$"},
-			{type: "regex", matches: "^§e§lCLICK THIS TO SUGGEST IT IN CHAT §7§l\\[(?:NO )?DASHES]$"},
+			{type: "regex", pattern: "^You are playing on profile: [A-Za-z]+(?: \\(Co-op\\))?$"},
+			{type: "regex", pattern: "^§e§lCLICK THIS TO SUGGEST IT IN CHAT §7§l\\[(?:NO )?DASHES]$"},
 		],
 	},
 }

@@ -1,5 +1,4 @@
 {
-	// TODO does hypixel even still play this?
 	name: {
 		translate: "noba.filters.repo.sound.mute_punch",
 		fallback: "Mute Punch",

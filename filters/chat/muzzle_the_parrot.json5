@@ -6,11 +6,11 @@
 	},
 	description: {
 		translate: "noba.filters.repo.chat.muzzle_the_parrot.description",
-		fallback: "Mutes the Parrot pet's repeated messages, which bypass /block for whatever reason",
+		fallback: "Mutes the Parrot pet's repeated messages, which bypasses /block for whatever reason",
 	},
 	when: {
 		type: "regex",
-		matches: "^(?:\\[[A-Z+]+] )?\\w+'s Parrot:",
-		partialMatch: true,
+		pattern: "^(?:\\[[A-Z+]+] )?\\w+'s Parrot:",
+		partial: true,
 	},
 }

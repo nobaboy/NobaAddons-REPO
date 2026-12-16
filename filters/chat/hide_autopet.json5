@@ -7,9 +7,5 @@
 		translate: "noba.filters.repo.chat.hide_autopet.description",
 		fallback: "Hides messages from Autopet spawning a pet",
 	},
-	when: {
-		type: "regex",
-		// TODO add a way to reference a regex handle?
-		matches: "^§cAutopet §eequipped your §7\\[Lvl (?<level>\\d+)] (?:§.\\[.*] )?§(?<rarityColor>.)(?<name>[A-Za-z- ]+)(?:§. ✦)?§e! §a§lVIEW RULE$",
-	},
+	when: {type: "regex", handle: "pet.autopet"},
 }

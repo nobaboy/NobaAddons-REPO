@@ -11,13 +11,13 @@
 	when: {
 		type: "any",
 		conditions: [
-			{type: "regex",  matches: "^You tipped \\d+ players? in \\d+ (?:different )?games?!$"},
-			{type: "regex",  matches: "^You were tipped by \\d+ players? in the last minute!$"},
-			{type: "regex",  matches: "^You've already tipped someone in the past hour in [A-Za-z ]+! Wait a bit and try again!$"},
-			{type: "equals", matches: "That player is not online, try another user!"},
-			{type: "equals", matches: "No one has a network booster active right now! Try again later."},
-			{type: "equals", matches: "Slow down! You can only use /tip every few seconds."},
-			{type: "equals", matches: "You already tipped everyone that has boosters active, so there isn't anybody to be tipped right now!"},
+			{type: "regex",  pattern: "^You tipped \\d+ players? in \\d+ (?:different )?games?!$"},
+			{type: "regex",  pattern: "^You were tipped by \\d+ players? in the last minute!$"},
+			{type: "regex",  pattern: "^You've already tipped someone in the past hour in [A-Za-z ]+! Wait a bit and try again!$"},
+			{type: "string", string:  "That player is not online, try another user!"},
+			{type: "string", string:  "No one has a network booster active right now! Try again later."},
+			{type: "string", string:  "Slow down! You can only use /tip every few seconds."},
+			{type: "string", string:  "You already tipped everyone that has boosters active, so there isn't anybody to be tipped right now!"},
 		],
 	},
 }

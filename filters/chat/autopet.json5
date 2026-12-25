@@ -1,0 +1,11 @@
+{
+	name: {
+		translate: "noba.filters.repo.chat.hide_autopet",
+		fallback: "Hide Autopet",
+	},
+	description: {
+		translate: "noba.filters.repo.chat.hide_autopet.description",
+		fallback: "Hides messages from Autopet spawning a pet",
+	},
+	when: {type: "regex", handle: "pet.autopet"},
+}

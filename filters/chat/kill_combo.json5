@@ -1,0 +1,17 @@
+{
+	name: {
+		translate: "noba.filters.repo.chat.hide_kill_combo",
+		fallback: "Hide Kill Combos",
+	},
+	description: {
+		translate: "noba.filters.repo.chat.hide_kill_combo.description",
+		fallback: "Hides the various messages sent from kill combos",
+	},
+	when: {
+		type: "any",
+		conditions: [
+			{type: "regex", pattern: "^\\+[\\d,]+ Kill Combo", partial: true},
+			{type: "regex", pattern: "^Your Kill Combo has expired! You reached a [\\d,]+ Kill Combo!"},
+		],
+	},
+}

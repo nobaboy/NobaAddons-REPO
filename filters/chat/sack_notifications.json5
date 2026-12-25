@@ -1,0 +1,15 @@
+{
+	name: {
+		translate: "noba.filters.repo.chat.hide_sack_notifications",
+		fallback: "Hide Sack Notifications",
+	},
+	description: {
+		translate: "noba.filters.repo.chat.hide_sack_notifications.description",
+		fallback: "Hides the messages sent when you gain or lose items in your sacks",
+	},
+	when: {
+		type: "string",
+		string: "[Sacks]",
+		mode: "STARTS_WITH",
+	},
+}

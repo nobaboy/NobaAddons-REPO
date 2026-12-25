@@ -1,0 +1,18 @@
+{
+	name: {
+		translate: "noba.filters.repo.chat.hide_profile_messages",
+		fallback: "Hide Profile Messages",
+	},
+	description: {
+		translate: "noba.filters.repo.chat.hide_profile_messages.description",
+		fallback: "Hides the various messages sent saying which profile you're on",
+	},
+	when: {
+		type: "any",
+		conditions: [
+			{type: "regex", pattern: "^You are playing on profile: [A-Za-z]+(?: \\(Co-op\\))?$"},
+			{type: "regex", pattern: "^Profile ID: [0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"},
+			{type: "regex", pattern: "^§e§lCLICK THIS TO SUGGEST IT IN CHAT §7§l\\[(?:NO )?DASHES]$", input: "STRING"},
+		],
+	},
+}

@@ -1,0 +1,17 @@
+{
+	name: {
+		translate: "noba.filters.repo.chat.hide_lobby_join",
+		fallback: "Hide MVP+ Join Messages",
+	},
+	description: {
+		translate: "noba.filters.repo.chat.hide_lobby_join.description",
+		fallback: "Hides MVP+ join messages in lobbies",
+	},
+	in: "HYPIXEL",
+	when: {
+		type: "regex",
+		//  >>> [MVP++] celxste slid into the lobby! <<<
+		// [MVP+] celxste slid into the lobby!
+		pattern: "^(?: >>> )?\\[MVP\\++\\] \\w{1,16} (?:joined|(?:spooked|slid) into) the lobby!(?: <<<)?",
+	},
+}

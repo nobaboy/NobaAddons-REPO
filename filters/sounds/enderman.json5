@@ -1,0 +1,113 @@
+{
+	name: {
+		translate: "noba.filters.repo.sound.mute_endermen",
+		fallback: "Mute Endermen",
+	},
+	description: {
+		translate: "noba.filters.repo.sound.mute_endermen.description",
+		fallback: "Mutes various sounds from Endermen in %1$s or your %2$s",
+		with: [
+			[{text: "\uE067", color: "gray"}, " ", {text: "The End", color: "light_purple"}],
+			[{text: "\uE067", color: "gray"}, " ", {text: "Private Island", color: "green"}],
+		],
+	},
+
+	options: {
+		stare: {
+			name: {
+				translate: "noba.filters.repo.sound.mute_endermen.option.stare",
+				fallback: "Stare Sounds",
+			},
+			default: true,
+		},
+		damage: {
+			name: {
+				translate: "noba.filters.repo.sound.mute_endermen.option.damage",
+				fallback: "Hurt & Death Sounds",
+			}
+		},
+		ambient: {
+			name: {
+				translate: "noba.filters.repo.sound.mute_endermen.option.ambient",
+				fallback: "Ambient Sounds",
+			}
+		},
+	},
+
+	when: {
+		type: "any",
+		conditions: [
+			{
+				type: "all",
+				conditions: [
+					{type: "option", id: "stare"},
+					{type: "sound", id: "minecraft:entity.enderman.stare"},
+					{
+						type: "any",
+						conditions: [
+							// yes, endermen play their stare sound client-sided in a data tracker update.
+							// I wish I was kidding.
+							// this intentionally does not care about the island check all the other
+							// causes do as this gets very obnoxious very fast
+							{type: "cause", cause: "ENTITY_DATA_UPDATE"},
+							// and yes, hypixel also sends the sound as well.
+							{
+								type: "all",
+								conditions: [
+									{type: "cause", cause: "SOUND_PACKET"},
+									{
+										type: "any",
+										conditions: [
+											{type: "island", island: "the_end"},
+											{type: "island", island: "private_island"},
+										],
+									},
+								],
+							},
+						],
+					},
+				]
+			},
+			{
+				type: "all",
+				conditions: [
+					{type: "option", id: "damage"},
+					{
+						type: "any",
+						conditions: [
+							{type: "island", island: "the_end"},
+							{type: "island", island: "private_island"},
+						],
+					},
+					{
+						type: "any",
+						conditions: [
+							{type: "sound", id: "minecraft:entity.enderman.hurt"},
+							{type: "sound", id: "minecraft:entity.enderman.death"},
+						],
+					},
+				],
+			},
+			{
+				type: "all",
+				conditions: [
+					{type: "option", id: "ambient"},
+					{
+						type: "any",
+						conditions: [
+							{type: "island", island: "the_end"},
+							{type: "island", island: "private_island"},
+						],
+					},
+					{
+						type: "any",
+						conditions: [
+							{type: "sound", id: "minecraft:entity.enderman.ambient"},
+							{type: "sound", id: "minecraft:entity.enderman.scream"},
+						],
+					},
+				],
+			}
+		],
+	},
+}

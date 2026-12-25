@@ -1,0 +1,18 @@
+{
+	name: {
+		translate: "noba.filters.repo.chat.hide_blazetekk_radio",
+		fallback: "Hide Blazetekk Radio",
+	},
+	description: {
+		translate: "noba.filters.repo.chat.hide_blazetekk_radio.description",
+		fallback: "Hides messages from the Blazetekk Radio about nearby players",
+	},
+	when: {
+		type: "any",
+		conditions: [
+			{type: "string", string: "Your radio is weak. Find another enjoyer to boost it."},
+			{type: "string", string: "Your radio signal is strong!"},
+			{type: "string", string: "Your radio lost signal. There's too many enjoyers on this channel."},
+		],
+	},
+}

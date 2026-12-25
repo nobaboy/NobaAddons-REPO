@@ -5,8 +5,7 @@
   "max": 1,
   "good": 1,
   "conflicts": [
-    "fortune",
-    "smelting_touch"
+    "fortune"
   ],
   "applicableTo": [
     "tools/pickaxes",

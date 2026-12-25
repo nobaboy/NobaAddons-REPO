@@ -1,0 +1,22 @@
+{
+	name: {
+		translate: "noba.filters.repo.sound.drowned_conversion",
+		fallback: "Mute Drowned Conversion",
+	},
+	description: {
+		translate: "noba.filters.repo.sound.drowned_conversion.description",
+		fallback: "Mutes the Drowned conversion sound that Hypixel has started using for seemingly no reason",
+	},
+	when: {
+		type: "all",
+		conditions: [
+			// for what-fucking-ever reason, hypixel is now randomly sending a SOUND_ZOMBIE_TO_DROWNED level event
+			// when a mob is in water.
+			// this level event does exactly what it says: it plays this sound.
+			// it doesn't do anything else.
+			// only god knows why hypixel does this.
+			{type: "cause", cause: "LEVEL_EVENT"},
+			{type: "sound", id: "minecraft:entity.zombie.converted_to_drowned"}
+		],
+	},
+}

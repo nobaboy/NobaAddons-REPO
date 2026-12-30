@@ -1,0 +1,23 @@
+{
+	name: {
+		translate: "noba.filters.repo.sound.sven_howling",
+		fallback: "Mute Sven Howling",
+	},
+	description: {
+		translate: "noba.filters.repo.sound.sven_howling.description",
+		fallback: "Mutes the obnoxious howling sounds from Sven Packmaster. May mute Weird(er) Tuba.",
+	},
+	when: {
+		type: "all",
+		conditions: [
+			{
+				type: "any",
+				conditions: [
+					{type: "sound", id: "hypixel_skyblock:mob.wolf_howl1"},
+					{type: "sound", id: "hypixel_skyblock:mob.wolf_howl2"},
+				],
+			},
+			{type: "volume", volume: 1.5},
+		],
+	},
+}

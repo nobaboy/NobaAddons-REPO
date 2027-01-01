@@ -1,0 +1,903 @@
+[
+	// This list is sourced from https://reddit.com/r/HypixelSkyblock/comments/1yrclvw/code_for_vincent_dye_prediction_algorithm/
+	{
+		name: "Celeste",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Celeste Dye",
+					"color": "aqua",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [1464601217, -1696512966, -1702432269, 191796461],
+					"name": "574c0a819ae1443a",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MDk5NzIyMywKICAicHJvZmlsZUlkIiA6ICJjZjc4YzFkZjE3ZTI0Y2Q5YTIxYmU4NWQ0NDk5ZWE4ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYXR0c0FybW9yU3RhbmRzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgwMjg5MTgxMmE1MmVkNmVkNDM3NjcyYjNlNmIyMTQ0OTViOTY1MTgwMGFlZjg3NTQ0YWM1YmQxOTM3NTgyOTciLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ\u003d\u003d",
+							"signature": "JJyO5mkI2+I04BbMVCrQXjAO74sJGLguyCTK2427xpW8bp+VVwRrui30iPPDxSNveqeJIGrf9LBvANQmvjR4YqTH1HxHTPiBlFwNcHg2q69Pk+uAr+sOh0WxL4qpTzeRZNEFPks6FVGRNaq6YxFjotX6blqg/SFd38CgTXizi138oCNnRp8kMk3pcWJQdMuUjS4qDgt+5Wp3byGny7MCbYV7QbBA7ZugNy3Ts3+EzlDSP1Zck9XPjs9OspvoCB/TnVtkIm/RwXdBx2owrmrvEodjc/KUZq5d6l17O4Q8ItHJAhwxXJ5kTZYllxCiKtcgMLTPBhSG2k24JzgW9pGy+1EY6JsE1BfU5qS9i6LgvBijr+AgO0sdwaJdPw1iRGCsDDonRGXNbJaVMJgPEb85yFG2qjDbpkxqjtC/CPoY6JmiTv301QEwmClyzE/aO9fuQaQM7tgQoyTuGDDs37Z7m+8Vtd13RAobgeg4aQErYAHmqHM8AHGyhdS+aqv2ZxGSYNumzc6+gNZJf1ziO/u9RE6PeRgoAGCBMzCuAPqcUlYaHGL9YkTq/3Ybuc0FgG4b+fyvyJvUV7/djkDhf97zN/kB7ckx2IJb5lV0vpORxQyO8dub8r6aHwvEyo3z7M3IR8W8IoHvJQw/eHLSJZYsRocf9tXnT9s6d+PcTDeCZOg\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Periwinkle",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Periwinkle Dye",
+					"color": "dark_aqua",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-1056830020, 1849511206, -1090093828, -2104090247],
+					"name": "c1020dbc6e3d4d26",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTM0OTM5NiwKICAicHJvZmlsZUlkIiA6ICJiZmMyODE3ZWRhZWM0OWY5YTVmMWVkNTdjODZhMGFjOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJFYm95UmV6YSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mYzgyOWY1NmY3Y2Y0YjQwMjIxZTZlNWQzOGQ0NTdhYjNjZjUwYzA3M2Q5NDZlMTI4ZjQwMzQ4NDNmYTJmODVlIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+							"signature": "ZoD1QkU6HQSFh6athdmqWxM0vs48h1RkQ3pETwCXVnUPi6/Hynd7pcdrXhmmPRtkiEtrXtnm08zcf92IP2P9LPlD7BZBRkvaXL8ZZvcNLedTEvpEZvqaGIypYiKo74dWnJxO/LJvr7cSXp3tphA5KcsDyoMeuNohAD7iIavwvk/y0IDv8Z4dpnmIjj4CPR2ouLDoBNdwGiDoqlqaN/esmW1BSR9c+QeZFENnUBQWkdGneQ1W7NcboO8Djd1fpnFoZZuFNxaYpIoah6bJrUdhXJ72m9tTJPxrPNKzGTXcyvGx4WYL+H5ywM56H1IiLzlxI/YTgUXHUKV/Qrc+Fs6qWkv4y/5XmFCdW4QJVd8OymjfhQ5CinYWaaLjkV3am9yQqQJaWazSe4Puq4gVk/4P2vWvUf8hKjbsNgsa8/JOUZ4IuM1IURVmWbhOqoLfjCOiQbOLF2YbeO1vN54aD3hdpU40KYupKft9FECAmpePLdDpuEgXoADLP43eS0bho2R6SQ51Gg1ttqTbuLLL/j+w3mXzZGhI+pjvj0/8V8Z3Dff+1N0mcezhy8yuzWDmiy+5dgN/KpwBPQ77PU3Ms7GsuXmVH9aX3krNq7+KYD0LGihOlisE6c9TZwrj6BGeopMLvIppR9yR6FZ9SAHsYq4Ufkcr7NFPGPIRU+dCDAWzx4k\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Holly",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Holly Dye",
+					"color": "dark_green",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [1182660338, -1888140820, -1521870245, -1872796594],
+					"name": "467df6f28f7541ec",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTE0MTkyOCwKICAicHJvZmlsZUlkIiA6ICJjYmYxNGIxMGJhNWU0NzgwYjIyNmFiNmQzOTUxODk4YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJFZ2d5QnV0dG9uMjQxMSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81Y2YwNTkwYjNlZGRlYWFjYjU0MjYzNmZmYmU0ZDUxYzc1NjNkOWYxZDllMjI1ODA3YWI1NzIzOWQzYjU5ZWU3IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+							"signature": "HTAdTpHJoC6bHukrS3QIYUr+oSZ6ZEa7pyv3CqEN/+HQPcnwzfqlbG1A7Kj8JX2iRPwhMRkoZGS8Q3XqDu/Qf1uaqoPgLvPStQOkeXiiHEpHAiyyUVqfOtIIKcj57nNYiQmmjwTz/HvOVsYhcejwik6lE+x1llyxHjswljXmpNcBTwLP5Cc4ptbzr2LPkFTL3ePjQ/NBK6YjJ3WZmt/JW/wRLYI9GXH2WxXTzixi27JvV/rAeBlf5ct03NbUfPo8uakJM+QvlUCompLmLTV8v7dpzOI5ouAY/cLatzB1+d2O9sL7d6XzCPU84HKvYZzQTA4bE0+2eEe9hM1V2hlxSMxdUSBelYLBDpKDZCOOU8SbHLPhegDj9jtlIka2JUGrC/vwhxcDqO0PFzI6dmn0c+TAVXRESu99KSzfxkGTLhpVeu54KwjCBgS5q8Kw+F94yAyii3J+xAGCtF+n0Ct22awLnNybFBPwfPnK12MTbdtUqfVIXbXwbOvpVKt+TkLcg0I6twrxE59jo0J46a3YsiuoqncmTrmMFXOCdukmuCUoxmINNHJQ/TMM+AmFgJW2PMk2c5Wdl+UFPNs6aaSTQmh0m9xTNzairpoAVUR3PRj6pVveDwRWzX0ygv2qiTJ+BF3mMkLRd5A4Us4ZK16UanWhOOBncKwFT3jZzdQ6sag\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Brick Red",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Brick Red Dye",
+					"color": "red",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-496221938, 30950989, -1594986587, -1453795421],
+					"name": "e26c410e01d8464d",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MDk0Njc4NSwKICAicHJvZmlsZUlkIiA6ICJlYTA4ZjhlZTdiOTg0YmFlYWM3N2JhYzk3ZWVkYzE4NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJXYXlkZXJUTSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jZTExMzE5OGE1NTg5NDZhZTM2ZTg4MGRiOWM1MTg1NzIyMWIyY2JlYzA5ZjRmZjUxOTJlMTM4NWU4ZjhlYzJhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+							"signature": "ACxmY6nCY6izST1PVXnSflkI3hayfEYRE2QPOywdIuhriRqVBGa/4g6q9g9X9eUPb1cyeuX6sZkcDf9GFoYApwxY24fc2t9PeV2A/P50S8+BR5YhElMYs5MhfBq+ytdAsthX37C9ZrU+o5wFpJgF2lRCe6BroLHCfSxJOAcmnf9TYeYD3fXApN3BtgL1o/OxIwsrR3boiZQOpeHMVY/yiFzj/yw00LTHPd4IpwwY65i7b8xPdwrPmza2sH/bTzFBMV0xBTniBelWTLOOuHxLchSWE3MbABVp6mFDapoU4yzxw0TN8GvC3Ma2ejD2iZa728AleM59DPvoyqLFenJ49WBT+HA+HW4bQ9qLg+TIT2gFBS7WVOuukCGQJwlwQfCA5GEUybCFOi1bjmJh9NqPkj3O1arTf+rDDib7eIPWaEX/0UwjJSNh8u1uK7ISs8VPl77pNMOu+q5p1AnA3IHrI9MO77JNdLAj4cvpsngali9iYtJSxn/ITosrODr9qgBZc968Md/wEgcvuPO98v4TtLL0WW7oZ4bGWQByTr89NL1ZrNs2fABREydsjGc+TF/ebS4gXttj9q87aFKRye9+rW3hBA1Q6aZTTLlwHs7HcTyAsK0gO+v8mgHGH0eKlIP5EOB0Jxi/rd0ipRNow1H6GFvknsBA8xJj+dyWX4ffO6o\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Secret",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Secret Dye",
+					"color": "gray",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [1879199411, 1398229264, -1937361273, -27103564],
+					"name": "70024eb353574910",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTQxMTcwNiwKICAicHJvZmlsZUlkIiA6ICI3NmM4Y2ZlYjE1N2U0MGEwYmNlNjQ4NTgwZGEwNmQwNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTcGlrZWhpZGRlbiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yODJmY2FjYjBlNzZiOGQ5NWU4NjQzZGU3YTQxYzk0Y2QzYTkwMzM0YmM1MTk2NTFiZDAzOWFlMWI5MTRlNDFhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+							"signature": "va2hjpkGgo2GAhB9yh4BhyNM6uykYPxc1juG+KVYD9/BGFEBl5jYzk8M8wvzQqn/kZo4MP5pjJnhc6cXxLHIQ/NmsumIQNQJG8jALoVkaGe/13RuKsW6rPKXjlt2YmV3rWP7ozLF6fWyOcPixUNIjuIA0XDtJKyVW4/VUvhwEGT2A2uTE/l08yFgZMctxKl+uscW9fqy10oXI+KZijOnKHVPp0+8kfmWp99SC3Llylg2UI+xQF+ZOG13e8DmtYBDbmZ3YKPCG37+d4m/BQ9dYUaHNMA+wIScGTtc3cNUEneXC9yUwRIe156Pb69Iu7JihK1Su5HY0Idgk33ZtDOmYoPe1j/psQGfbCb+yq8m+JWmL+rwklD5ppmYiVRVj5CrTXYkd05YVYY4lX50OSs4VkokY2x0QqxDyKz31sV69x39WlzpSEpZNoJt1GzNykUrFzVflr+HFly55x4Bcn6fOS2qgimctyzhR7LTH3fTZqM8NMs2yb6WAW/hFa8EQ8M9mPRR/OHuzTcd3xEuxDgudvFZT/Gh4b1qbejoN4S1zN1qzm15wsjcDN518E66CXjxzWZOPr/whfOE5WsQ213TR0xZuaI5OmolWmPvqAeNy75G7WwjMfSO7ehL6uCA5viYJerbu45X/KjnUWeJWYj2xSUV9LE5aJyVSU2dopNnRdA\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Sangria",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Sangria Dye",
+					"color": "dark_red",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-1510761295, 1922385760, -1698413740, -1553446817],
+					"name": "a5f39cb172954760",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTQyNTQ3MywKICAicHJvZmlsZUlkIiA6ICIxMTM1Njg1ZTk3ZGE0ZjYyYTliNDQ3MzA0NGFiZjQ0MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYXJpb1dsZXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTJmYzFiOTgyYTYyMDZhZGI4MDc2MGEyOGNiZWQwYTgzNTAwNjI3NjhhMDQxMDY1MTkwOTNhNGRlMDQ0ODYyOSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+							"signature": "BzfkGUm3RJ8z38O4Q1jAz67fXF0eUtk/FLxO8mLjSb7wEMLQ8KA26q0RIjOr67BqWEEVnZJu6FjLYtBjXJCfJY/fcE8j5WQc5PgUW6krS70aaFWva4546ntK/SDd5SweWB0axLrUyNYj57K23QWXwogm3z5d4rl+wm9RJpgCR2iqgcBkEBviSgw8n5jW31a0XUr9Z5h6h3Bwi0L0joCE4uQkfr15jU1E+rlEUYj4i4FJF2jTsYR+ziSW60b9l3vNmpNkYBH/0fgz31PhS0AJnWWKNOO/YdMRWEJ9zGdj5HfVWN0lK3/uszWh+NCzxj03yEvoFjn75Mh+IQVMSJgqVYgaV9kEGoJQhXfNbPXX0dVqe1Cvpst1DZvLte3Gfjy6K/nWzkE4vFyFZvBrd84BLtNNUwJqEQMJEiEejLcB0riu0fj9X7n/0DKesgyRcZbgIVWrboFAejERr4P0P0WpRzajiBkJk14laTeOls4EXnRPOa09NA8psVSLr4tVIcxaJy5bHwoNiNJngLAF9zd4vq1q98Y/GBpUCF1VLDpSe2trTG42HUxCDEQzl1nML66nRfp4pMjtt3k2NmfpUVjqP7Fn2cYy4BA6iGV7CAZeB0ck0qR8WPnstpNCk9JQUKk6aHXjiNnegOwh8Ly4JNC8pric2nzlaR5nTENiRZs+/HI\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Celadon",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Celadon Dye",
+					"color": "green",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [493467829, 1392004065, -1797014151, -1794690467],
+					"name": "1d69b8b552f84be1",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MDk4MjkzMSwKICAicHJvZmlsZUlkIiA6ICI2ZDcwZjM0OGFjODA0MWM5YjY4ZDA4MWUwMTUyNzVjNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ0ZXN0YWx0MSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kYjQ5MGYzNmZiYmU0MDYzZjQ2MTI2YjdlNGYzYWM5ZWI3OTNmYWNiOGY2OTMwMzFmNTMwMmE4NGJmZDE1ODExIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+							"signature": "C/bmphwCN8uOtOmgAgGsPhQD9subkl6ef7ZpoQVCMU44sK8+wSmi8J8rT2XPZcS2Fp95igKEDGXVNgp8hoLDORDU4g8xnlVd+O/iflGU/iKx3cs9CAczTbd1C2u4LkDYW3kcSXGRtaP59NeoLze0G7kvXlUaCvOBxCT4RwMEoHYump25sa3/djPG2tnH9m7aliE698Hgj1EfiBi4EVFzlvsM/PgqmIpd25ysP1PaLhPUVWBpL1YUwLyDeLk+38HJLQzPY1Jv0cn4y+qI9PGA43oYloZhk31upsCJsv2jn3Cc9aye+CzZWgKW1TCCzrMYOrG7V4153f+STWlLSXvvaADKdcJ4W0o0wMk7R/u4h6UpZ2bxtVVNeki/mHi5F3mpvsQcD/5VVTStbba3XIhd5S3Okz4M6vlk4eCr4Xn1CZ8o2OCjtdqfjbMmnN57QaV9KbIAxjVCBylYZpY2UpQoppMvmRyL0EgLp7WRK49IbH3gKwfbAgeDxIPU/VknKQ/SC8zP+UCPPxDZZZyHwC0Llg7qXpFQdY+4ij0YzImxMeI9pRTy+mJslDI74YGiGTf7fQqB4I9Le00bbNYshhSHoXoIUqsgwlnzpkeFqEzMvhfVgixzpGj5OzG5vupMm3OTyKNW1obOL42ZB5Jh2cdNOa3YMIP3gRk1JEOftc4t8OQ\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Pearlescent",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Pearlescent Dye",
+					"color": "dark_green",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [1655500429, 920601402, -1718481076, 1821343928],
+					"name": "62acee8d36df433a",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTMxMjgyMCwKICAicHJvZmlsZUlkIiA6ICJiZTQxM2Y4M2Y4ZWE0MjE0OGMwMjk0YTJiYzIyN2U2NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJGaWdodGJveTEwMyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81Mzk2ZWNkM2IwZjlmMmQ2NDM5N2Y5YzBjZWE0ZTMwZTI3OGFlYTc3YmQ4ODcyMzYzMDI4NDM4NzlhYTQ2NDVkIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+							"signature": "QCkk/j+vV2FALduNCUZLxciqDUn1wbpvHdD9A9XCflq2xzvCEz5C74XU3dutQzMsQGRaK9dEJF65dn8jDN3GYDq2/SYEa1R/hTvkVsxcb7AXGoiZ2CfQDK+sCXwHA7BBFCE2Yjpo/GuBQVju3C30CLpM/olIto8l4qkMQgK4y91ZwjNRAjOyfaB7R+LJqXoBsQQ2p0VxGks5Sb0fe16j2X+nyvKY/gNGhHQjX1fQsjAyqmleUVg5VgKXEfwlrx2AMd39CsAeekSP/XIstS0NjgVbwkR7h+3zumXkDE/UKvqY+vhP60PJVlkokK9KKe3RZ+/prJ174IKKmGw2Yj9uIZFXe6Um5E9NN2vmfeta6MIwPPTxzt6ZzA2uiAj2553QHR9kvcj/q9Waf0YqCVpgUcFZkX+xYW28LSVGDcgvw9FU8aY0kY/mzJPV1pm+I3ZgT6bA9apJXs1JG/r8h/Deb0NADFQW0Vlp9Up3oY9N8D7EnhMf0ibWIqHsstIGP8BpGiYoZA3kbCFu3Qnx9w0V6yipW3BocFi2/JviQzXrPLyrHbN6kQUa7fHqt4+t/qHmZY8yhSDg0rDjomAquSTEymXhBZJ48QFZQtaaAcaf2lMJ+qbhz+KjP/nXX67qRG/kszYTVsyvikdrK0CBHcT10M32jcgPxMq4qY7krZfO4Co\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Midnight",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Midnight Dye",
+					"color": "dark_purple",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-138135266, 1030833445, -1924093311, 18072679],
+					"name": "f7c4391e3d714525",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTIzMjE2NiwKICAicHJvZmlsZUlkIiA6ICI4YmM3MjdlYThjZjA0YWUzYTI4MDVhY2YzNjRjMmQyNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJub3RpbnZlbnRpdmUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWJmYzg1OTYwZjRmZGI1N2JiZmEwMGM1YmE3NmMyMWJhYjFiOWY0ZmI3NDQ2NzNlNWI1ZTM4YjRmM2ExYThhOCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+							"signature": "ObbdnTJQRen5ePDm+lvLP4R2UVOq8DI0QAs9X/yUvkVQJpvnnhjLQpMEUhYKlbJjLXAzshOqI7neZ+gBpws5KrkL9QYo0ZNQwnIbNZ4kl7BX3mlIqDj+1kEdxHibSYVsOZYwbG8pufGeHJh7lVFTKyXT0fTDFnbN6IwUuQQ2Z2XBCYJ0I/vUpt4v3a/x47czKUPgywX+ewsXAPfwwmiqpbg8Zieokj4h5cTUfSzY6854s/NBbUlg1yepPB5C1IEaGS1FRfWOn7wv4l99sq3gNZm/YQtbFFuinwF9BwxRhXikKuxa5XSUjba4MTXE27CWBvuAKNftK0AC530dZUVGpvip+HNW1ohmqOVoRtyDHCOoNk4o9BwVBBybfaDULIJj6WJtmPkL8Pgqongx0fwd4c4XH4SrO/eT+O0KL14rs3GY0m31DnLx9Ir7NJszYL61zF8j+z3wX9K0/s+5PGmIeR4XryVKxA0W99+lZmljAWThd9i39ymROJvZlzOdoRmlNkbOJySDuRdku62uZM9ipTReHdd1Ca4SIp6fV9MkyxEAQdr425ewiXPRjmQ9D8U39B58eANtV1AfG6XvI2bkyBoWnzMz9dvbnzzQCFuhfyi6qsUQnk7askbgmK2CYOCgJQ8b5xEXhGtEme5a3l3lN6b54PkFEQ8AwqBMOOcoBVU\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Necron",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Necron Dye",
+					"color": "gold",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [414134724, -2030874729, -1202422767, 545417950],
+					"name": "18af31c486f34f97",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTI3ODI0OSwKICAicHJvZmlsZUlkIiA6ICJmZDJlZDMzMzI0Mjk0ZThmOWVlZGNiN2RhMWJiNzlkZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJkcmFtYWdnIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzM3NzBmNmNjYWY4ODYxZGEzYzg4MTI4MjVhZmFlYzVhOTVjNWYzMzZmNzI4YTI2ZjEzNWEyNTk0YjQ4NzU0MDIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ\u003d\u003d",
+							"signature": "CuUg24c0cxcmGMtGigXBKWGB1boTTDv60bEHZMzXV4a+pzkDVCR8W4CeMV/FH9bfisa2c/qwRF9rNWWVfD8ctlHCtF2Xz5RChm73ZQJO1wX5rQvTYrD34kgc5Ri++UAIfL4PNWsUcZM/Bly98NS3XmP51wc/b/X1Lx1lyRhE258RvbAbGGrci1Z+WCe/P5AjxF76NbTBsHTDd+RqNmkUnOckz2Os89oi9r02I9BGqmukJC7Gtzl4UtgyifJ1wLYGBMazjzLaNP3VQuZd+1xzMLqkjBKeexosIV457G6fi5R9aBoriS7dfNJScB+0EIlluLzZ97Rq0sLy6PSSbIuWPC/HwnMfw2O+GGCOyzOtNOpj4SV2BDcsXK3pZtdp7raQ84Oa4E7DYsk7X9aA7iIrenozARywdVxj8/QdczUMWhZwPkQ9myCVxtgWAcBYKrPUyBFIGyZJI+k/VPfA7viw92XbZNyAiq4okg/IHJPksHpDxmJEjI2fcLIK7SIRAojzs38lLwnRC3BnQwQvsT57MB/maL5sUiItaC2O75hRuul/FY+gsRsSm5Vwi5qlceGm9oG2b9jSedeFZRX1G9thoCJhTamuXDkG7O1mPFvrySevZTSS6TZueKOaz3oPecZeY+5PtNa50h//BoCBiuRuWYN8IcCqLGtqIMq809v5NH8\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Matcha",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Matcha Dye",
+					"color": "dark_green",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [429044974, 147145107, -1807247945, 460862240],
+					"name": "1992b4ee08c54193",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTIxOTgwMCwKICAicHJvZmlsZUlkIiA6ICI5MWYwNGZlOTBmMzY0M2I1OGYyMGUzMzc1Zjg2ZDM5ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTdG9ybVN0b3JteSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NjQwMmI3ZjcyOGZmMjk5ZGYxMjM4NzIxMjY0MTMxODYwZjIzOWNkODAxNWUzZjAyNjAwNTE5NzMwN2Q1M2VhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+							"signature": "QYKA+t7iS0ElAvO1xVN4NyARr6SQgQRq8V4OTRGB36teX5+z0scwWchUS75Pp6rWf33ZLA/ab7yR1HGxg3omy3qUUDftC1fHWB13qqURL0HxLHePhdB1gq639hGwFyRzxUEbrKOR0/k8O0e0YUYT6xbv/ZnnUxOgUeh2fFlmzzYNTD062AOxlpJdko1FyK8liW/GJ0CvFWtQrseDT5LqiK3OwXmEON3KJSTwmqCEWQkxRCplv2eIdngylpLW4YyuTbV1M5T9qBUenu67ooWZvhw/luJoZ5mzc7bIPQ7Sz4TNu/00mUyuyjw0UYJZp9qtxw4P95STUYzY1urqazGvNh42w2CtB91T+uYvRavNSCLRMRbKD3cqibsmEylhDa5XWbG1Q6Qe0zHzNv6hTeUNuCtxrNMYNu/V1VGeegE/+b9QIMQRcepnRRVUxkWyXB/9vvThUcogeMv5U4c5t87CN/8wxGwQfD5s6YkJHZbfpWSIZ5vLskUmRZ/eOFTtqrO3d9EH3mjrMFXiwmNR1ENMH0aTVgZm2O7dTjd7/xMMq158bdk1Jn0JIigxhACuhLVGguZnAjFocvBfWl+Ja8InxFzXOW8H9yhNOCkxSXwKBlD3ohgslYPdQiGMu376moJ4mwRVAoDkYfUukUBWH5jMT5CCQ02EP67PphcVf8st+2o\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Archfiend",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Archfiend Dye",
+					"color": "dark_red",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-456382342, -1910291427, -1109104778, 661403790],
+					"name": "e4cc287a8e23441d",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MDkwMjQzNSwKICAicHJvZmlsZUlkIiA6ICJhZTg3MzEyNjBmMzY0ZWE2YjU3YTRkYjI5Mjk1YTA1OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJGdW50aW1lX0ZveHlfMTkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMThkOWFlNmZiODAzNzdiMjJlMTI1OTJlOTVjZjkxNGI4OGY0OTEzMDYwMzVjNGZiY2ZhMjg2ZmI5ZDM2ZTIxZSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+							"signature": "sX0mUybEsdM0UG9pW2Bo2P8AlBED8CZ2bkUOUgoLPsFRuD2m23GHAEqDK5BEwUaZqfpDpxZYpWd/x6SQ45q4kgG9WhWjUN1nD49UobjtARZhxEt/IdhCQtpOV9jymJlEp+SW03obq/WuhUI0yqPP8Sa2BOSjrYLgxBWbvkDN4f4Vgmhw2ZkHrZpBOdKTjCjKnxtPrzws28OFuivDOLecB53iLgtPuONjSnlR8J7240qefzMyLpAID2Cl/H4vp0DOosfhwU0n4MDgZWoB0lHuxub+EoCULNp77w/VUJXH7uAYjGKSDIFU54c7rBx/EXPge/pugjJayIVGltHPwjt1SrnM6DoP++JPW8aydnQGsEAq6UqeS2NuCrVQeSundol2k0MZnyqSYGnnAnvhmMwPOvIMfnK0Z8KmQBsDdqryRZbupKjpYiTThu4RuF37Mss3en9ydHaAo7Ca+Bz22PVQtezsKlUVAhjT6VtK4ngWGXNzoHWQwHgyBvaCkRkSwwkZmyA9G7I/sLng7nv+XnJCRF8eqkfE0V0sYSeaQsKGVVXX49/3hV47EYfFc6WghvW4lAmJ6pALoBTm3ZEgPHKvNqwP2Gwlk1LUGA+3aU02bfeTxizFsEIASzVTSScX0z9Fu5IBI1+iMXSBGWcAZjk7aqsR6TRh/vm5r4/utC3Jd9c\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Bone",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Bone Dye",
+					"color": "white",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [2011827258, -1581036658, -1980299141, -632596216],
+					"name": "77ea0c3aa1c34b8e",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MDkzMTI3MCwKICAicHJvZmlsZUlkIiA6ICJiODU0NWMxMDlhZjE0ZGRjYmY4ZjhmZjg4ZTU2NzI4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJQdGFrb3B5c2tDWiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jNzFlOTY4M2U4MDM4MzU0MWVmOWZlZmYzOWM4ZjgxNGE0MjY4NDE0OTUwMjQyNGMwYTkzNDFkNzI2ZjQwZDhhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+							"signature": "elCVQ3gK4y3kDzNM5mmX627b7VXgwxGxsX+kgddbYH2TeyCJ9WqaO3B/mJlZuxy0t8Ptn17tGWpLUa8uYmi2+dBGPzzv/ombY2f1Jf44XrAwnjE1q2PW6LUmoC7f2qmrFUFWe5gOGSCDzG9BmLTd0c2McdY9KgpHCct0N9yfR4+TPJkDkk5KTuBclTqosdKQ+0C2a444xVq1VezeUhP08f6tj/YqcNOgVgk12OQS3lTXxAlxwADvW48fQFAhCGsMRaCrup6ap2Og76GvqOVpRJJmxHzrdlIcqhKCEwEbaYFr0GTOQvjw5w6PBAK7TsfdML40aMWkm857jG0GgQbQw2oo1I3PXhUEraqLc/OHQTRu6pfbqV58z9XW2E2KAz2epU923XjnVu8QytQP22svaYmkw0rVbgKB1BjEHjpYpUbNkSxOYL+QmQjRmh+XVXfejKr64uX2Bxa7+sDAucnb08YEhGMp1g1whEE+3cvKhNHpIy3Bn6rWqrI2ykRNXQR3Hp0D2XfKKXbOCwVeq8neSzuCwojt2fD5gS5tEwlNayTFFUZsY2U/oeG78XBXlUtWmxsKgNqzcwk1ZoIDrtLB0c+7FI/Zx4SCJUJoPoknkp9IHb1+NWIKQ1rURkWf4FKwC7D9oWZnelaRdyU/21XvlHvbvmYm5b2mbDBZOYrj0+w\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Pelt",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Pelt Dye",
+					"color": "gray",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [1933185260, 1728334766, -1986955176, -777533570],
+					"name": "733a10ec67044bae",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTMzMDMxMCwKICAicHJvZmlsZUlkIiA6ICJiNjZiYTQ5ZWFiZWM0YmY5OWVhOWY5NDBjMTcxYTkzMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYXRlaUxpa2VzTWluaW4iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmZmMGExMTcxYWY4NWI0ODYwNTg3MWJiNjZkMWQwNGM5ZjYwNTMxYjYxY2IwYjE4MWY0YzA5NmYwNWRjMmU1NCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+							"signature": "GKSdbDGGRuCkNV4HqSZCjzJZqW2NGfERykF4t/xRYyBYkovHZh4Gcm/Ru9lHdb2Y1EZMCbTUe2C/X6tj+wLO0VWGdK48Gw0KbOLEKryx535YohqsYP8yU79naEWZKpk8Uf3i/QZPWXWov5OWVoZfo+iZhLMKWmPbPMub4gR06NOcughvevB0VwjFQjLCtWih0QrJZqslpw6a+LoliEu45RbX7kDa3sGlS5/JKrQW2SX6YvxM+oDhqZg3xz+fdZFlDeb1esxHRHqc0/Jg2M8ZdNNRoS3DpNZr1v1lcYOAg7Mkzwl/YCPgLBmh1vxoNQqSdFuB1gwrtbUd0kZ/cvUDtV7LL1EPQW9xGov9I1Qwfe5AmhUh+D4GB+E0CwGOC36tFSLG8nm+/dp5zsZfvHRKC61R4ByLDH9VaFJle6kCv22BDpHzBZ5ZsPvTfdxq08++Ksub8Kkr7cJ9839/AqnHutJHfFqPysnx6J35OWv/HTXin2xLE22uh72as0K9ZxdZ+Bs/1QMnioNt3xR+nV1weCuSOxvHP6Efb5FdaqyMpjUjI0bKiS9LICuC7+knQ5CJlOIcGVY/a5zimk7InbBwIbOts+j0P9+h6tGwxBu2axElF/ynJGbTRTFU1ySzlVbwwbjMxxePbg4KybXHzlWWoRy0YEl/xDYSpKn+7+yjCnQ\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Nadeshiko",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Nadeshiko Dye",
+					"color": "light_purple",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-1127295968, 968769960, -2013222620, -276234385],
+					"name": "bcced42039be41a8",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTI1OTE3NiwKICAicHJvZmlsZUlkIiA6ICI3YjA5ZDg5NWQyYjc0NTU3YmM0YTkzNWYyNjU0NWNjNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJBaXJwbGFuZUdvQnJyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzM0ZTVmMTNiZDdmMmI5ZTVkZDhjMDBjMWQyNDU5OTVkMmIzM2JhNGY4NDFlM2MzN2RhNjYzOTk3YWIwMTI1MWYiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ\u003d\u003d",
+							"signature": "iXjy+ij9tUqPMgI81noeDaZsyZFnht8L5ER1/BQXKbj8dQDpcKYUCiQpSlQXAue7mUuuAoSRPjFpDPWCgiCLySDqVS1gGVBsDUUGO807j5495drRj0PYltepF/11OVn1sN5FPDfuQ4hubPmlQvXNvTta4YaBrfhKQd6dlhRdkXpnfwo04kO1puRE4Xw2uuYDnlCGVwtk4R7/nU+EOoa0AiuOkSM6agzq55iXABBobLZ5LoJGD+zZgnc9AVk/zDvcVz5b8bJLWsn8SHBWbLax6XrQpnpGURND7gNAwxWs2CuciCpkpguhr6v1F6b/gPbxvPgAGkWlZykTmrxD2LRVp+THh7VbHjY1oLnDM2wtI7FOnb0ks0TyVLTKTIM3xuShEf89cY/6wcFcYd7g///2SGSPzj/F2IPuD5hpg2ZYZrVnDI0XUG2QEI6Kl8PCWwB8Q4O6WWYvlDspUN6GGQLIp/G3yyfsA856UYAC67TSEEQde6VIN+2Lufuy/MvxddyTqRAS99RC+UDgVcdVIsieqIpcr/TcXrKqm94363snIpxy2EMhV9lKzGBgf/5o/mLy2BpzJvFS6CR/XvsuDwNEWcEiTSvZ3aaq8WlML4Cv84TttTW6n7juiktAekkNVmnbEZwAwbbidlPNZoxJUz8ZxaofZUfwHmE+RH27PBF2FeI\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Frostbitten",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Frostbitten Dye",
+					"color": "dark_aqua",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-177388316, -985513281, -2129547408, 2085554632],
+					"name": "f56d44e4c54242bf",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTEyNTE2NSwKICAicHJvZmlsZUlkIiA6ICIwNTAzNzZmZjAxY2I0OGVjOTUwM2NhMjhjMWU2MzlkMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJKb25haDU1OTAiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTIyYjkyZThjOWI5ZGIzNWY1YWMyYWQxMjM1NjU1Y2VhZDQ0NGU1MDc1M2M1NmU5YTcxODRiY2EzYTc0NTcyOSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+							"signature": "ml8h/YprKCR+uMZvUGuq/XLolawGQjZzF0sZQOvnuRlwkTuSDzm6a8vwGulTVxEJDPPznTaQrl4o1mKYtq0zda2y8Tk7wj5AATCCdw35xAjCDdYEy4o59ax1MsVsbZwvpKvnDp/VtLpwEG1I32umcis/lm/aIT6lLadmdA+W63WM3vs0Wa2LsUFmaHrym3pbn250G4j62t11Xqb8RaC64fFUW7/4hiYw4Iwk52USxtFlcOfr3P874oI+8jrUVJSgOHfZuIVxlG4vppPP86ekHgy88SorzkWPeVNjMUlu5yinqAsBRtr9kQLLhXgAKbA07NN+8H4eOGDd1AYpcFgyUgkxymgPFuS8x16AVcMcsBvrXe67kccKzbLyqt9CTX0GMnDzpsUvKP7vdeoTJNy7K71kP71yBD0lLrO2eihcaGtV3hx9srAGXf2t2Y/4YiAD4HtSwMoerNnpKd58/I0UrRgmIykwzAlU+YouUMXcNPz3rnTT9wdkaQl5uXUppaj5gs72wC6cqDW0wjX13xAu3o7W2XNiYVZBOwEzcGFWzr1JmqZ32hhOb55j19GKCUtqALi0GnxKamqmyXYua+fR3PJNWgnSMalGxMI52k3x9q3eEA+svGenEr3n93TbTW10sRv29aa2SRhAquJzbqcIxpajCw4Xb9KoCR3ZB2/WPwk\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Iceberg",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Iceberg Dye",
+					"color": "dark_aqua",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [900852401, 595084158, -1585529474, -821742542],
+					"name": "35b1eab12378437e",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTE1OTE2NSwKICAicHJvZmlsZUlkIiA6ICJjNTI3ZWI1ZTQ1MDE0NTRkYWQwMjhmM2Q0M2ZkZGViNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDYWxsQmFkIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Y3MzFjYWZmMjMzNTk3MGNjNWM3ZDM0NTkwMGIyMWZjNTdmZTc5YTE4YTdhNjEzNGEzMmJkZjM3MjIyZDMyYTkiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ\u003d\u003d",
+							"signature": "VZ+6WeUZNZ4ZyNI90OozbadATZl/pdBpbhEa4iK9dsbTfTMeYy9hTRenIjAXSQB3mEHSmk/ZP5g2/DAKP+eKCzc9BMKNbPB4XyHPE/1DNG0YWEqQ4Mazjfjtz1y01ckscBoqbReJgs1vvPhNwCpWvYapcCJwrhgpB2j80/5pYz94+zi2s/R401n1mhvGZbYGRPu5T2PJGLCDporQmQ+ByMly/rV1XsWTwjLTzdjsl2oSGdGhJ62Rj5i41RJ0wdQjaArPefm8bVWG6qmKktpDuLWrNqVwq1c+PUwTDLpoW8tByPg/ZQRuHzIlLEmnkItcxDxWWPkunHVyyY5ohVEsiiynONcMbsJ2rj2rP3Ev6kYqP4+TOdNXPnoNdJ+DiaixF4+Tpl7z0Ihu2Zw+FWs/FVbG0ZgTSfvEv/7Hygl4XaEzu9k1bsta5dWH3Kr2mHkXgENawWwzfnbPbrpADMRyL/1bYcCHHiwvGSDaoYEnbMUHDWS2zx93GwDwR/HsiutyttIxQ+fYLeSdc6MqHoZW62f8rDlGCafOsvFhX9JYc1qpdL+BCjEEQK0kMxoxJrBydBOdRx1T5iTP51kYbai2OfQG27cmT1zz5zymvQNJ/LGIadjmT/rMfprWEnx//oHg4JKN0qVrrFcJybsdEXAfTIgCK/BE0HWirsLtvRzqf6I\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Brass",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Brass Dye",
+					"color": "dark_gray",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [1029234484, -796441248, -2133403836, 624485959],
+					"name": "3d58df34d0874560",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTAyNjg1NCwKICAicHJvZmlsZUlkIiA6ICJlZmI1ZWQ2YjVjOTU0ODBlYWFmMjAyZDIxOWVmNjBjNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaWtlSHdhazAwMSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jYmFiOWI5NTk4YzQ0YjU1ZGIyOWQxOWEyMjgzMmVhNWQ3ZTAxYWU5MjJiYjNjNjVlYjhkNTIxMDgzNGI4NDY5IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+							"signature": "vFeGhbO+PrBz88TS9tUlgyyRBMK5gz964Bl+9bAQF4nKkMravHkMDPUZzPW0p0ls4Khu/V59nV5uy9f+Oh45ALWtB8LLhP0o6HfpTKa4ZyHsIbdjyYKHVUUcxF1eTBJNKujDf7/xnzTigyBD6lRKBpLERW2p2+AOEpkUYKS/OHCoieV0CvErE4aJXFSRzPSF29eKa/b8SmkqaLVO9x+mS6E5WMeozxfLLSStbLLJQ+0Pmg4RofZPS5vZzw1gJymIewiuVVubgrDsI853CEMoESjb+7AWglw5KGsppo0iy0PWEFjI95TfHr212p1ig63JQ4fHoL+nlBVh/t+O3+/uL5qor9fWzQCV/RveQS9cOLyOYgcej0x+vUzFUei3kkiFjxv4DSLLHTmjEnIJHweRe+Q1MMkdB03qKwnxXYs110V5ghmZ1eBgRC06Sr9oz1mFMM+LnCpRFMDoodgrf31nopjRKSTvLFJyh6i4ZPKdv7LR1cbtQZHTlozVx8oDkcG44RSJszJ7lyb6lsuuOYZ0HV+b7GXHa+AKZgeI2PCKfFCYa7SEyBsT+wmrV83VtdWcnmbHUxBtHPWVwvM8JT21Uq+p9f0TSDI9QpzzT8IkbTeKt22k8A55s+lHwfkwJ9IxPanQJyr6KN/CFAnqLmk/F0uFL5RvkF6R0dAyvB4OXRo\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Dark Purple",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Dark Purple Dye",
+					"color": "dark_purple",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-937335400, -1832695343, -1123988210, -842159318],
+					"name": "c821659892c349d1",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTA1MjE0NSwKICAicHJvZmlsZUlkIiA6ICJiNzAwZDM2YjRkYmE0NDQzOTUzNjc4NDVlNWViZTA5MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJleGVjdXRvcnkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTYxODJhZGVlNTI3NjM3MmMyMjU4MjU2ZDUwZTY5YjdkODU3YzY3NWY1NDc2NWFjZjczYWY2MTY5MGE2MmM3ZSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+							"signature": "BepYpEKu6wKi0loQQLGYFVqEZXzcxtPLuIFnxFnGJ7NbStFZJ5Iw79KB/gvNcMNlPZT2Sl+tjRt+W6jeBF8Ka7OeUUppR54KMDJxyebn2Sl3MRRPQbYzgdT3C+NBBUk0FczyreqmBImqHPbNM5It+MrWe5T7GUZHWsliNIJ1lWxQli8IMvG27dIhFrujRjVrFn3vl6vhamZMLv6jT4MYOPftnlmp+2KsnTHlzKphABX3at4E6tW10zSCq7ir6B5MlOXfXh0sb0iKaEpq/ifDWY+Gu1UWBFP1I1FmMYiu+xqO/DqbEgiij6nqndblwuAVhRZU2H7jNBL/1NfxlgY3w3BovBqdXmPtY8vTF8vftrTiTLCd4vSiqNykOsndlbJkL8/5uiYkMIFhWrIwdtrvUvHGSJvnq8RyIOpF9q+B+BDMyWDGgj+KECJQO0qHIEpJ9zurdePUnn8F3V4JCDfUPnG0CR/a4LY+mjROGr5lsNqmIsXpe1cFG6GA7yfpSbdSqjhWmGnfly5hsT81Wp4KnHSuDFV+PDDVj2/k+JqmSqPybRnAwlWpt67Yk54HzXMEf/4j4r2fEkW7dAL8YxUYlnjA0sw/BMhFmMryMzc5EKfrKef0qlAwZw0HqXNtVm1dCkg20TqzaqAvj8vAA371Z9Z2BcALfwlVEr5APfZvoyE\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Treasure",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Treasure Dye",
+					"color": "gold",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [2095992577, 235227822, -1669728114, -1218629533],
+					"name": "7cee4f010e054aae",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTc5MjM2NzI0MCwKICAicHJvZmlsZUlkIiA6ICI2ZDcwZjM0OGFjODA0MWM5YjY4ZDA4MWUwMTUyNzVjNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ0ZXN0YWx0MSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mY2I4NjIyYTllYTRkYzQ0ZmVjODgwNGZhMDc1Zjc1ZmY3YzRkOWU3MWRlMWRlYmZkMjFkNjgzOTc1NDM3ZjM2IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+							"signature": "wH+HYt9TCaPdTde9J3RQe4WLfqf42xBeybMxJT4aGih37UQF7wN33sdQ5a78pZ3cLX+LATp/JjjqmTzjlp6HDe0rwXzTP/6qsPVJ5kpDcMNG6vX+VHb95c1oN06qDF9b3T/p00NydGIivCfjvJ+D6BA68r7jnUvhH7xCyINGlf4dsjSfJ21bk2sB1Xm+zmSZ+6lC9PaLa2HqSj7r3snxvYuP/mxmwqrle5FECzTLbmK6bobmfgU+fPlLu+1Rjb7Og8UVCjoy3hu+hswyijFFsgwnNMJoRNGCoi/8CWs/sop9xHOCbJymx844rDqAQ9lvNGLi3g5E/mrO4fG2FIOeryD3t/t2dM85Cv64l/2OfDDBoFvUbaD0m4DZhCXepAuaOXgPHru3HHB6jhI3ikPAWkT8GfRjZgwW1Fln7qJkhcl1x1Vb1/ohDC/+/+LmCcVInF56WwC1bJNcddPQR1SkRphb5JedVuwGvyFfXEg8i4yl/Ddi2O0qj2JrNN1nKt1bm12dnZzM+BNWYsgZ2AnhDcYfOxzY18BeOk8iyjHUk3n0dgj7m+Kk/eLimQXsd+3aLTvqWaofEOlztOifdNf0YSiRtigm2iONJ8+HasM8nBIftHOrrmOnGAIsIXksUCozIPrGE3OT93omSZPm6Weemglg9NxCCulvKrNPkzeni2g\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Flame",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Flame Dye",
+					"color": "gold",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [1789000610, -759804251, -1510990992, -1827936421],
+					"name": "6aa1fba2d2b64ea5",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTA5ODA0MSwKICAicHJvZmlsZUlkIiA6ICJmZDIwMGYwMDE4OTI0NzgxODI5OWIzZjE5Yzc4Y2E3MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ0dXNnIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2UwNzIyNTBjNjIzN2ZiYTRmN2FkNzk1YzU0YzAxYzAyNTQyZTJkNzk1MGQzOTIwMzI4MmUwY2M1MTA5NWRlZGUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ\u003d\u003d",
+							"signature": "xURPTAIJrIZtrOfod/w8zvuB0CkyBB3JQMDuNQh6nNsdEl5M2n1b7oD5INQFqv7KPcY1VRpEzaT8z4lyrGwhD/nMMh/iLWOkWFuPPyjBMoRaEVjgT+5m7O4kvAOtOcXundsB8mcJgujphG60e3Yu74XLkSs4UbzK9o+GJ7/7os+PiBtdH01SxrRXXJ+0FlJEXo2GAlw9W3q+t6UG4b8v9CSh/lEHKGrDA5O4ZYOTYd0eqcBOMIiDOr/Gk0s96ZcuXuLca+j67XW/tZfCedBmrdyiygZ2qQnExgJWgihUGjhyi/WzYe45dqQKS7jPAP8DnlLZWx473K6UtuV2kxQ8doL13jHc4mnTzld3e5FizlP3zIfajvAOfcThtf817Kd9HU3ZI+EkIaMu1EQ6oYrf90zkMIB0DjdRe5uN/Uv8SA+ViybPNCVAx+8qF7NdAt5vl1ivNyWIzirK4+0vbf9HCHZRSQGeoQEUf9YyvZsBa1ebg1OVMxmwjDTNsZD9M9yuH+wddzqU8PHiDLOfoxw5BOuIQV0GKDmcAqpmfex0vq4hhr/FY9PUd1UtMM7gC+0pkzra8O0lh3B7A+6rWL+M37DCvrmEwwyaDvDGEV0jjtKY+BoSEy3TJlOCfPc6A589l2ggUSviKvLxzBi9PanQwVRdE89zzytUcS9Dm8N96bY\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Fossil",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Fossil Dye",
+					"color": "dark_gray",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [601404731, 939478638, -1528007680, -432043333],
+					"name": "23d8b53b37ff4e6e",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTEwOTUzNiwKICAicHJvZmlsZUlkIiA6ICJlZDUzZGQ4MTRmOWQ0YTNjYjRlYjY1MWRjYmE3N2U2NiIsCiAgInByb2ZpbGVOYW1lIiA6ICI0MTQxNDE0MWgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWNjNjFkMDZlZWNiOTdiNmJlYzJmYjk5MDExODIyM2I3NTM4OTRjMjJmMDJlMDNkYzMzNWYzM2QwNjQ0YzIxMyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+							"signature": "SN4DKBv6geoVzdLWR5gi9E9brCk1v83cWbHWgvf0oHeTXasXa62KJnuemkdSA/a4PQdZfeeACazFr9Nh4P/baQY83jysvV/wm+vvdC0M1ETUuPnOzN1F0Nb3yo/7MLcAZLyQV8lbib6LqUiTtJSi1cV7YW08Ll/fIV1JEN/qt3okoYOLZq4J4RRJgiRi3aQl5A8Ow/8M7vQAWNz2v8X8upI5NskXS68X5gdad8MspShbahdJpU1XbSdfkJjb04ZW7a3RnOE016wp0Hyl7Q/tkZfJRqYYYsudF2W1yC6ojoqkfTixkhGzBG5PQ6KfuexyoiJGvWuJIFoZD87DEJ+a6xL8TnaLU+efqikSYBEZoj42VYn2CaMCaQlr6kYJexU9zW8BHx8pXsO5puCAU2zEjlCgtfP2Ub6HWYbga9hmn9zk0m1QpA4C9337jePEWDNfG8INT0lq8d18+Wt9rcOCCDJasZunJwDNZffoZp16Mqs2jMXRxWQmcCZ2FEGULq3xM6jlISZJp2xesmEbf84SX0u4sBedSZXhteprGZJ/6e8nvO6fa0IWqJ2hhORJJ+4uMYRn5edK6O16E4JMXcN7lDgim6fMuy9OA13tAInidMjEat5OSAdkqM4x09nczfc1sXjhLQzq25R1NB0dajPNHpmNEQt16Zx5nvr6FRwV/FI\u003d"
+						}
+					]
+				}
+			}
+		}
+	},
+	{
+		name: "Nyanza",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Nyanza Dye",
+					"color": "green",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-2133813649, 1345406437, -2145031323, 545924065],
+					"name": "80d0966f503145e5",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTI5NzM4OSwKICAicHJvZmlsZUlkIiA6ICJmZDFhYjdjNTYwMTM0YzQ1YTA2YWZjZWY1OGViZDVkNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJDbGF1MTA3IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE4MmU2MjNiZTk5YjM3NzE4MDNlNzg5NmU5YTU4ZTk1MjIwZTBkNGI2MGZiODhlODEwMzIxNTVlOTZiYmRiZmEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ\u003d\u003d",
+							"signature": "R2pV775USeOmCAeoDva6Jp0rL/Qgz/WeAiUF5VwypbRP+wXXVPuE65BeC8kJbZ94B3SVQPrEWDFFaeR7BI5hGo44Ks3jmRe2OCCZY/co33gFKO+UB2Du2thj4qACPGLOAx9JpvgVaiEgxndvDP1Bzh4YnLU6cLFIfqxnFSDQms0vwPE86R5s3iMRhwwLh7ypifPNrZXZx1LE5hSgo0lgBfteYDfYQYIO4c/VZOqZhu9+gZh4utOBGaov5uiqNZjO8imFU1knJYRdMT/UB6Nxghet1tZNUEF+1jb4f8n2WMpvncM8c4NcCOP+4fF2MDFjT2xd45xEeBW5OXAvCdW8WYXfJKdBahmkUC1Sh0D9+pnZzk5Wo0dJXfWA+WAPqemk/I79do+AAUzlHCrI721L9YfWKdi+XrPQHjXz79lGJMqxGwzyuEI6VVWGxk9r2XGkSqLhPVApchi/g4eG2B29LrC5QeSCUVMewyXJpWIiwszbQL8gtIu88qHWhaEGJtqjdMylewmCyZncaRtChVSBUpR0Ifa2Syz98V++jIq2mzvpAngH3xrXVAKlVBQUwctdVBsd/zqA+ZXOBtVhlXSfyGsPga67X3X8WtfY1D5TXHVGjILnlvAOHolXpe8m2F5GZH7xKE0brtnVYBYeXxz+TtABi4G4VK53hrp5e04kLXI\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Wild Strawberry",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Wild Strawberry Dye",
+					"color": "light_purple",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [1735176790, 1763067773, -1265540048, 1154267733],
+					"name": "676cb2566916477d",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTM5NDA1NCwKICAicHJvZmlsZUlkIiA6ICI3ZGY4NmY1MWFjZmI0MjQzYTkzNDQ1OTAyZDEzYTc0MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNclJpcHRpZGUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzlkNTBhYjRiN2RkMTUyN2YzNDdlOGMyNTFlOGVmOTNiZjQ3YTY0NjViOTM2ZDQxM2Q5MTVhODU3NzJmYmE5YiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+							"signature": "fq/leRY2arkfq2ZzPonlbitz3NESQWz/eEbxq4Ls7I1u/HBy1yq3jFNKCKz0aEoWLrB8k6WQZ016LST8qREaGLUvQzDINOt+MOQNdhdn3G5zFvANp5LujPDKR9Hpw+cP9kFTLLR7KUC5Go0uN1vAVPs9MAEs00okf+LDrm4PFNBg2drEiOLZdIQfCOHUe3OOz1wP2AmyrvJwaiBmqdQC2prOna0/tP3unN2NcHo3cHr44wgbtFxntBTZVwHUVELp/9p5m53SR9akKz1ZeSmHXzv9LROOnh1anLjp5W7IxhAUaMpy8IhB1lEGTy4L03lK94qFSbxi7HI3APHkFVD6ZKGmrKNjbouOsHy9ZAVjCnY3K88cgw1gV2qugiQe2cd+UQHoMxFj1hFwwhCDD+jM+d43avkv0tQI/TSYKmOfcIgaLLpKBosHf+3wyqjJUxt24uplX4nOZK+oBYhy2kCUrlQXGbJ09lJ+XRu6Fn6rn/galPFr24c7eebfkd6nSe4UI8KC6vpZCYvyCILod3TrtGW50ysmyqxS3h5pSXRVnQiuC0ewFpDr4LPAioL6/2H8stPTBJNvGiES7Zy2hg4y3tkNKKn2nzlx1Yn4/lqHsxrdcJJgtS6Lvn1i6YTUMJ2bgto/k4LvEe4/10Bij/jgrOBG5gFTYGPyoFJFoOEr/BE\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Livid",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Livid Dye",
+					"color": "gray",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-1815892806, 1313688086, -1267090574, 377040499],
+					"name": "93c3acba4e4d4a16",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTE4OTA0OSwKICAicHJvZmlsZUlkIiA6ICIwMzA5NGIxMzM1ZjY0M2RlOGQxM2MzN2MzYTliOTQxYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJDb2FzdGVyRnJlYWtERSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84OGIwMjE0MTg5YjVhZjhlNzM1YzlkMjJlYmNiZjZlMjk3YTY1MGU4N2VlNTNhOTI3MGZkNzI0YzdiMzI4ZmZhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+							"signature": "XJi4VMkezCaAwg8EgWVp5F0HFxcbmpiUwtM/xw7wsTZZ/T7FEg56vNsrvLIfDGylwCLEYw2yWEH1LJV3e6VuNjm6htW47hrog3y3mTPkj4sfiaHb/AdipWxhHG23DZZ9BXFyaYUDxiwMpUC0ovGwybS2FREVNZbAhDQs/7PSk/PZGRaeJ/wLbLFPzQiYreDztgobsO4ILpmAw16cG3GdS/1is5tgkEYsmWw/g4COkmAd9WbltSRg5lSVDWE5VA03GqKLWJyE3hbt03hjQxxDeJU3X2DIdTlavPXM65cQ6v4RGxGHvkF2DfvLzP/dgKXdOk9eFc6eo+0ZEfTq2bcEEpXd9WxScpFK2lGKxElrY7D6PJFjMvpMZul5Zb0ywHfZnaanLZkb7ORhUruxXRRNf5I7TIxEAsDdMUdCefSMnM1ZuTt4d2cpqskfilWdrpbxyuLMoKhxpcb605OX4aeDG20+S3ZLsyB6XwqRfm67DDcvh4wja/Khb2oNn8nD4J1zd/8oUy4rKkCJTA6S435nLFC045sPcJtrI7d44fVX1MuhVP913WfDRPW+xF2SI30qhSNZ56evoA7Z9Z1wVBs6+VQ9tenNeDOY1tzKwS+UJOkCJB/kQt8UsolKiEkLOfbkCRpT6PodTnV5E1Oeof7E1HNH869vmNC2JcyQQyZOv0c\u003d"
+						}
+					]
+				}
+			}
+		}
+	},
+	{
+		name: "Emerald",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Emerald Dye",
+					"color": "dark_green",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-1190324133, 1394361398, -1562061191, 603684703],
+					"name": "b90d185b531c4436",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTA4MzI3MCwKICAicHJvZmlsZUlkIiA6ICIyMDZlMWZkYjI5Yzk0NGYxOTQ5OTg4NzAwNTQxMGQ2NyIsCiAgInByb2ZpbGVOYW1lIiA6ICJoNHlsMzMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTdhN2UyM2VjZDg3NGQ4MTU2ZGQ5OWExYWVlOTc3ZDY5MWEyYWM2MmNkZTA5ZmM2NzUyOTVjMTc1OTgxNjgwIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+							"signature": "vfP4078gyVrPA5Lof47zb+Y7LC2YAFGxuTOzghTpeiSUrVyTxnV8tLBIVhymLcMfWtCY9QCkZ9ecsxEeP8oF9n+3m4MVW+6WREuix35PicE9BqNOHTn0FEbtaQzKIIH4yOYfpP0U+uwu1B+MK6pvb8UrEzLoFYJxT78b+hYuA9HnorzrXVScW+G42Uztb7GsiXSDnAQZbaS5WkB8D6WFV3GjQ5mJyNBLXek7QoDl9uFjCdF8otfdyXMs5GS0CkgkMdNwquj1wwmSDJl15+BMrkWa2AfAhd/9eUcVS7U1SuiefimkiDWw1FGpYAWZaOy3dyj98FlY8iTaZ4+QT0PRuRBCizZodN9w/Cd+9o7ltkb1gqcoVQ8u/so+Smtqh+ZlFYLweFlEiiqu4gVA8Mo3GF2RePs6JUdRpPovjFxOUbTLxMH/1b/Km6lzWEE4uXclLf8q2bZCeJc/XgDLcZqKv9Hhn1hcQRQm/zUlINYMKqNGuXjghOPJVBpmsxqYt90CbVr1lWpca/Z0cDq61+u3aqw+wn7VxihTlSYMh5l4rIxD8uoEbeK3oJxsqY/eGvfSHGALBJl2GgdNRolqIm3w1bNsSUFWlwB1JoprW+pgoRdYgf/SzYfcJV54VI4Eq5CphzCFwOviBVxk9H9EQk7GmhySRVnwj7fIFGjvMF4huok\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Mythological",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Mythological Dye",
+					"color": "dark_green",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-979673639, -785037361, -1299086434, -1924848119],
+					"name": "c59b5dd9d13547cf",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc1MjUyMjI2MjIzOSwKICAicHJvZmlsZUlkIiA6ICI2M2VkZjY1ZDcxNmE0NGZmYmUzOWU5MWVkMmNiMjM3YyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ2aWxlX3NsYXZlbWFzdGVyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzRjNTQyNDcyZWVlMWNkZWU3OGE3YTE3ZmQ2ZWU4MDZhMTQ2OTU5Yzk3MTc3NTg3YjZlMjAwNWU4NzRhOWY3MWUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ\u003d\u003d",
+							"signature": "HbPlqQOo/tyXifkzasDgxO+Fvtv8u8sDhFd+T/BqFs2WqbwF17Si9dQ5ePv6GNM0ZnqIbbC/QBMm8xMWqr3taoU8lkNLzwcX6nFEfYMQNJRvcAP0Fqrz03PQFYzNh0wjZbX+FeYvvLcU7st6yVgOq2ktRei0FyZzR+IUtZ8AOxo40IWE508UzjOVj52caV0GH2W3ozfV54azWMXmkidLhKwZAkhWS90F9fIKdvlu0kphmHhrylK5J+H5J+0z0iMGaozpEfHH0jmt2Q2jYpULL3KXIQJsO21BKxBMCOdoGT+ss51mIXEMu+huyqUQbKAwglSW58yvt8CExInZ8wgvcuHIGf+NpNTi1gVvvQEFOd36SBguNzquwZk8farv1DhxGqoriiNhw0kNsxfvYa4V0bbuFKydXu8V+hjHfEky/mbL5eWYEWcZGoVvVkqpj354gevauiLSGSPNqKAukGirHokM5UtQRQw+ZzoZPXK+tcOy71+cvKcypRlkFzPxN4LF4VLsTgAPqZXXq5arx6bmH4qmQS2W2dhp/QvKKL9PDXJsJiW/J0sISERhbNjMiX3F81EQ/FwwK7MnwkBjUyKuZjFwQDw/IdMqN26ajzOb/5M6UQ0FtZxpPp693VMvodh6iXDCrHXBXJwDRWJrLT1Ak0vh1QjHAXatkW9EUu135iY\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Mocha",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Mocha Dye",
+					"color": "dark_gray",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [1657033673, -1578283085, -1731816307, -136708903],
+					"name": "62c453c9a1ed4fb3",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTI0NTUzMiwKICAicHJvZmlsZUlkIiA6ICJkYzA5MjA4MTM2ZDg0Y2Y5OWIwMzFmMGI1NzM4OTdmNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJLRUlUSF8wMzAyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg4YWNjZWZmZDYxYzk3MmZiMDk4NmIzOGFkMDEyZTNhZTIzOTc0ZTkwM2ZjNmM5ZmFhMDYzMTQwNDk2OGJiNjMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ\u003d\u003d",
+							"signature": "kab60HAXqU9Uxl9GqxtelJBXVd4UsnTUWmgnjUvYhFGi6zBhXyhQA+sQngysjpadhMSmu8pdHTFnYGtmDo820Uq96yNfGpQj5PhGkHP7InFvo5famWKzgfwI57hGgHHLtV7KeX1HY1C7G8kpd7jeE3HS7GYqNt9LBsPmFXnvB3Qz9r5cyrlkr7O2pvmxrKtMAGdHxLDHjrj3YWuCvmEGG6wJJ1fkfs+jMXLADkgaZUa1GpX1BJlEU6NPLG5xl1v6ZgECb/jYG/zVYcd9qtxXunoLHQwyT9zxd0aDm6sPo1sdHk8vDqNw5PNM6qnzQK1fZC0TC0STCZTfPDUcavUNYyf7npmLS4aRPeMjtjPK13tCQsBLA7bBEx27PgeXA5jGPl71IOMVXhMmvxX37K7LZI/CI1ASnX8L+qnEkr5W5EYzLEinbjFyMN6rz/2qejYqdkzGhcHbEdLU9Eqb8EvUfUxwsIvfwHsV328rIqIc8tEVEBqI5X71zwB/NiGuOQ8drolWvBTaxjd36nmc1DRizRwG7o27KPYC42DDG9VkcdMtMJa02SF5qkasBo5u+6tAyrANtKmLjZjpPTsR/0DlNXLmghu4sTzosh9ZU+PUZnWjI5H0rqvggR0SJjfamyz28cQD9kf67JwQClbHGIU++i9tqIBY5XciSH614UH1KmQ\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Byzantium",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Byzantium Dye",
+					"color": "dark_purple",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [2030966789, -1439742443, -1710414725, -1983382901],
+					"name": "790e1805aa2f4615",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MDk1ODAyNiwKICAicHJvZmlsZUlkIiA6ICJmZDJlZDMzMzI0Mjk0ZThmOWVlZGNiN2RhMWJiNzlkZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJkcmFtYWdnIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzlmMThjMDVlMTJjZmE0MTA4Y2UwZDlhYWY5MzMyYWMzZTI3Yzg4M2U4ZjRlZDIzODM0OWZlN2ZjZDBiYTU5NzEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ\u003d\u003d",
+							"signature": "YZQYgQRty6ihPFYzkrJ5FplIgFwZ9kO7O0MRLiVOTMWFdrT+lqqpq/QBppqrQ9la2h9F2oi8gxqACjBkRil6WpnJiyZHFoATCw8BqTNIG1KCE6LHg8qEJQtV/P8DXgZHtN0XmqsykeHpZD4eXvNP0QkM3O9DRj8EeP3UUab5xpRWgH3gs2pcQFlPN7Trvm2nqgWaf8pzwBx5gycCikIMcZR/7DVZfPgCaIGZQhvvSOEDp3py0sWXVFnE6FD0VXYvq99TACfBn+lmLpgI9FV4Ys8Jqcq4dbWJZqK2y0h46HhUh/A7PCfUxN3+8hR6UCVgTFBMVkVuH2JY6IkQ5fE9O69NFaHTlC/BUt26zFHWZ4m8pflZq+IJBNkDSCedVdVPut5M3wiIctl5pj6ppnKQVbPZI7zB9Co8wi9oh8jGQk3PWeMCR2l0UkJO3eHeegnWd+0M/NG+NjB6kkQPe+t0zI2O7lalR5XFs0j7vVAv/5OIYmnlNp7VracXqsC9N7edA1gbXHT3EjpK5G803rTG/AlfTuzmplEllUWBV8x0GKxReOs03xoZN2Vy5COIycwIzlk5Z6S62acr7/De4JPeFJbU0yHd7i3UuZ2MbY6TxMjR4Rgw+cOQFLiyJJK04KvS9S2HQ84p0T1oYH6azaRAyA3oaEPfvlKcRW2LeV48Ygs\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Jade",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Jade Dye",
+					"color": "dark_green",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [749316569, 1101220176, -1976381822, -576160280],
+					"name": "2ca9a9d941a34950",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTE3NTMyMSwKICAicHJvZmlsZUlkIiA6ICJiYTllNWY4YTc0Yzg0MzQ5YjY3ZTg2MzBlMDRmMTI2ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJhbW9ndXNwYWRvdyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84YjIxNWZmNjcxZjExMWU5OGQxN2E0NzNmZGE4ZTVlOWQwNDI1Y2NkNmU3OTQyNjY1NGNjYjU1ZjNmMGNjNjUyIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+							"signature": "WX/WzvAyFnZ4C34F6+tG+PHEzipbqmt6sh0g7yOTDV7Qc1GxPeJMNk/X8QA51yguB2mKVXjL9xSJERTCdodPMIr2IX8yRhjcJEFZl8M2YNWo81M53fYj50j1ObzleJMu/3cpRrds2nXoZvLxCfl0afBm6bxfLnZMGmSf4bKPRQa6qydA0aBybCcO+T/BaCZ2Qi5vmsPIeSqiaUVTpx5NO6ef7ajppzVBVVwjUbDAn6HQF6KyBF3E69IVT6NG9QRofNKPfgKI4X2ri2MXR/jCe4lxnHZF+Em9/nngsoDjiERe390qlJAO4RbTDlsgxX6IBo4swM1DU84krMzJSbuI+3LiL23ogMx9mqEFqBUhxAg+B6Qlh2oexni8617IkeDl1ZM+o/S9tcvyiOTExrGC3Yvk+UZx7OTe+L5JEvNXsTvGNl1XCqujv6BzIjQKrawwkMhXcyDMy8AhYVbrxBHYXdGs9Q+4CzbIAI9iq2DjQ1HPL3kygF6t1CyCRl2H0/ZPrMXQbZv2zeO0K+dUkMh/vBHJROc+DJpa9lDtJHqA+4Enyddx2nVm4oyMpglU5Yc/dzX7hfU8UiNNbh/AQed9T8d15hmKsqnkoMPk4WVMz9+7yDo1mVaZWD7teR7JmH+i6Yg4J7zTaINIiQR3NPJPJ4NJrh1/kBEkzuLtFRKh5NA\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Aquamarine",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Aquamarine Dye",
+					"color": "aqua",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [246243626, -1540734010, -1718988122, -204090465],
+					"name": "0ead612aa42a43c6",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MDg4OTYzMiwKICAicHJvZmlsZUlkIiA6ICI1ZTEwYjc5MTY2ZTA0MTNkYjI2MThkMzE3MTc2M2Y4NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJPTUZfQmxvY2tCdXN0ZXIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDcxOTE1NjYzYzI3ZmNjNGViNTBiMzM0YWEwM2ZmZjE3NWVkMDM2M2Y0ZWYzZTAyOGI5Y2M3NzFjODFmNTQ1ZiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+							"signature": "rHjhnjE+u6+wxe3bNaT6O9z+rA1CXkF6funpeGjHzCTPdxB53NIkoaepynbDgR2AMJcR91GF9c+rct3XKi1waYKZ5A/TgXNIMtINrX2vnw5LV3gRYYdePSoGQHGHh0kJmjjND1w9iKPAB/xoV/+6DxMJjS5CSwdAOOf29z9ouub1svmdc9JtMDxFA2pMotsbyOwZQChqwR79wnx1lk1xQuTCuvTx5mLLw+0OoWxh9PFXTBzAI1p2gtYqNK6VHxU5rMviLALFZSRygkLqTAtoTvMOTHhM52vHcR/FOHxicqtq0lOavSuYvtzQZmnw3enYXdxBxxZ4gjJWbtnBuQuJ74XDnevupPob0lYDp1302khzdgONGbxEpyUSuLpf2D9Qi/5c4EIsYtw5DyL9nCdH/WV/TXADaXh9wO2TGF5AdgLaMJYS2Dt+GJp/HFRbDmDxZkYdxiiqFu0ysa2ccc4zcn83kBCcsPZoI3UV4xUNKcdPJSJWkcFpDDJGD5/5w69wwtApNQzHDv7w+AzBacLjlApgYdFWw1w7DUz4jrTMhCblOrHQ4G7TkUQPw05yRX8+BrFSoQYXr2eI0v0njFxLQFvDXJvOyAt2mTrnzg5/lFtj0ENQQeC2Z4GfnGorMzwh+G847A+zRT1urKMjv2NM8cjqyxumA2ygiJHmM/fhnSQ\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Tentacle",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Tentacle Dye",
+					"color": "dark_purple",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-1570589000, -300724317, -1527951841, 1257520154],
+					"name": "a262b6b8ee134fa3",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTM3OTg3NywKICAicHJvZmlsZUlkIiA6ICIwNDg0N2ZjNWM5YjY0NTQ1YjI1ZWJkYmJiNzdjNjg2NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJuYXFsdWEiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjk4YmJhODA2ODA5MWJmYjcwZDdmOTc5ODM5MzRiMGRlYTZjZjkxY2M5OWVhOWQxNGFmN2U4MTE4MTVjNGJmNyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+							"signature": "lfyohDQUf+PD4n5fESqEXdR7sirxTvUo4FPk/5OqLe2UTEpbuGhaCxzaDviwlPCwtk51/wq/LHPlxCkPDhCy7VIXSmTV8gvrsGcGw14QRyOtqyGv6Sn3mems2BsPzH5Y9tSfOf81FxifYL9KyJQZcBtNslxtrb0YBRDwzihabjbdeE/xGNtJSA34yAROUb1RI3CGvSDcus4lksE7Zd+9GTOOf2L+03Ci1NuY5bb7klHr2NcW1V6CSMQWQ2xfKBQiVnXHvO5S7SEQKj/Vp36cyaobhE9n+rlQhib9RSsQ8dz4TjNlFf+vgRZIg9qyLpw5+RxXAlYYQrVCn+2weGLjVpOOAFJxJr+bSI6EVkiyGvMIGYd030inHaRjBdrXaqAsO3g+DYCLlJ2DbXR/n/EBzhCsMQSJkEYc2z/txPVToxrok7Rqt7gqmPnz3eIGkU59UsvaSjjr2yyhnj2sum57pEZWKh+ywYjdl7dJCg7IzCxAHZuuGMxZ5W4F/YqWvvB+UA+JTvtI6jSqnJlWVnUxXKOrqL+YgY3GsRRF5dc7Ea3/I+vsr1gGEF0ICk+aecOqPTuEnTRPtv7ZNqhHs3C+NNObJqRGaU6c4JG0HpMTlw4m9U2ISofWRamYgz9Nu4Z3CtT96A3vgzBpQ3LAj6MbVWEQ//oMPOc/g6eBaReWmZ8\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Cyclamen",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Cyclamen Dye",
+					"color": "red",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [2115179918, 1931364803, -1807013628, -503964409],
+					"name": "7e13158e731e49c3",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTAzOTIxMSwKICAicHJvZmlsZUlkIiA6ICI1OGZmZWI5NTMxNGQ0ODcwYTQwYjVjYjQyZDRlYTU5OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTa2luREJuZXQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY3OWY5MzUzMWZmYjNkNjAyMzIwNzc2M2YyZDczODlkMTBkZTNkMWMyMWRkNzZiMGMxMmI0ZmVjNjU2ZTI1NSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+							"signature": "SRnTSU26XF8pT1c0BfH7RmluHmhdv2lKR/k5E1g290AEm6q0BzGljIC121tqnYbvkP/6p8HZ2EVgSM0fVO2tIEdTWugCjTBswW6I+xMvCfTB9oRHsVGDhebQGoJYfutfhIDPYp24HVQqK1jnjrhE8qJjj/w5tkvv3t+JUAJpdAc+nXqLwYaP9B0pXV//gZWch27+x09nvsAB//0z0sgsth9RAjGGM7K//TWUKLel1MiwaqARY0qdm/3dSpN1AQrZcF+PkGJKdTOriTyul7vhcAnhS+FEKuzQcHkiYNk2ZpXAKEn2r4b9pxeQlI4qIPFRbXv8xI9OWCmqzNsDyc1dc+by5eEu3nstsdZ2b88/4IeBmpk9Aw/eiH9XgwcnxzZgokAR+GdC8vSnzxYFWUGS9e8YT4/IVsVPbbUTTvdBZqmaljO8lsu5rsg4bBRR8HjwghFx1ncLv+hGKPGIZuEEarSE5JXFtkei/wrC+11WRuDsLHdl+KQMAtmipgxQDOIlYlGT3GeD5KER+zXc6/ijqFBdCEsDQm8GDp/UyDm67w6ruNtpAfX0pOxCV9/79HCi6BkQGGp1zInbGtDLZLRMf01qVqE5N4cYuSeFpJ6uyTHcO9TX1ADmXtJESSgExKmkaOTVhBmw1HgiEy4MTtPFTMWQhVhLp42QMVweeJ1WtTY\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Dung",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Dung Dye",
+					"color": "dark_gray",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-1003537041, -1392361419, -1719804292, 1430996237],
+					"name": "c42f3d6fad024035",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTA2ODA5OCwKICAicHJvZmlsZUlkIiA6ICJkNWRmZDkzNjA4MTg0YTdlYTgyOTNlMzFlZDY4MmI5OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzY2htZWtlbGRvcmYiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjM2MWU4NjQ4NjQ5MzZlNjgzYjRmZTBhNGQ0MTMxZTNmN2FlMjJmZTkwMDg0NzQ3MTczZTMwNzFlZjBkZGM4MiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+							"signature": "m/IKi+0m4l62+AGzlDb2RZ5d4sUmLp9/fw8GXpFEuAOlrgJfL/qqee74yoRrnqFHDX8tQzcJrQ+1lMNtualMTzweaWdES9gNl2BDE7PliWiyF7m5G1OM8FyaVaB/twyskASoqjL29ep+P8P6XujpVAHtYDLNkz0nsPPl2Rau9QvB8PrOeUXOEZBuLC+9OitHT88dCopQiLqxFGwwZ2LHUZrb503KEPfMWzfv6HHfdF2qONUMVhO0upUpLf2GE/be5Sj0zaxfzvDXExbDrEvsIxqPamB/m8gjzVvM6YdTrczvTi4Gzc1gMoEayksp7WmhmJ4iZeu1DyWvBouRfeElTBxi6HX6vnfF4CX9c19lJQUsFjF/QrSERdlNABLlxa9N37tr9+c57Ma7zSdzaeQh31+Y88fxjPXB++MvMND/ghj3t2kFxJ3L66Hs3UzORC2BqZ/RRXiLNa2gm7yF/HPWs1Kn+rSZ8G+7RADghzXdeQeSy3rzRutCgNylOgAPpqEPXNINaew6FG/YlUTV0Y6ab120nn3iEZBE2ZLQbf4YktaaN9ieVV2lI2mlcL7fy01VUZGL16CiRP+Bl9HRMwLAQorYNphA8nmGjqOTBlJRkeW8vrbrz9JooqPQ5N0dBkb56KgzMKIKen+kDN/uEJUgRYAgW4R0ZpEJm7nHYQ2s7SI\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Mango",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Mango Dye",
+					"color": "gold",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [-42678655, -1653061300, -1357504220, -432231519],
+					"name": "fd74c6819d78494c",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MTIwMzY1MSwKICAicHJvZmlsZUlkIiA6ICIyYWMwZWQ0MDgwNDY0MThiOTdmZDRkM2MyMWNlMDIyMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJLaWxsZXJXaGFsZUsxMDQ1IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg1N2FlNmYxOTdhYTIwMDdmMmQ2ODE0MmQ1Njc4Y2E5YWJlZWUyNTJmNDgzNDNkMTUwMmJmODlhMTg5ZTkzYTUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ\u003d\u003d",
+							"signature": "RDFH3rIDdYUR0EmbxIyjYeu7LFCXpuR562PJ6z5PDR4srBOh1KmNRl/mynHWyrL/pl5iKSGfhntlg9z5n9PZWEFSLtC71fsjAU7YoTFmwSwjwvpDFAtxnjLdelIJTsiTmZwL+1OQQAh3ZGFrbcxWmAYbm+J03apH0aUNz3QykKjS06vP95YVyI4xdPAqUeIphmPXezlbFx12kOj7ShV87VduQVIK40O3yKSVzMlpnVNt2mX2GUXr5fPA58cS1f8ecHN1BXdgFYIZ9S78vT8C1sRPTiuYFnnRyWRWyeMFfq/Zovq8kEflYDzH5IZKCsSAu1T4cQ9C0IzC8pv3Mf+uWvSXrO4kdH+RT3e5/FA6EK3dDOM4JjdrCfi85/ClzCEL43fh6YBthVcEOJsJ7tJoyvEgoDp11gHTjuVthyCMlMT2GfQPBKiVdo+GSIgkatC+0JEjPw0u/lqhoYRKOMngxiLdf1yMcJfv/5Nfal7RbUlBJW+kKLrro9uCDWgQPIxYacu6aLwQ2Vtgcgm3XYKwDLaNfnzwgKfRB0vQ8+YBs/oghdzxYM4Y6qOFJhKihGALe1DBS8HfVza6Ks8FjT0m1PfdyQ8LGzNceVgLFF8uUx2Tuz1jUHsvh5tZvHqZXlvdv8aypChMvZkeB8cyEdJL8WZZQ3a0bUsjTod5NBNtSJs\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+	{
+		name: "Carmine",
+		template: {
+			"id": "minecraft:player_head",
+			"count": 1,
+			"components": {
+				"minecraft:custom_name": {
+					"text": "Carmine Dye",
+					"color": "dark_red",
+					"italic": false
+				},
+				"minecraft:profile": {
+					"id": [826281395, -984069217, -1792925205, -1870682689],
+					"name": "31400db3c5584b9f",
+					"properties": [
+						{
+							"name": "textures",
+							"value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MTE2MDk2ODI0MiwKICAicHJvZmlsZUlkIiA6ICJiMzMwZWE4OWE3MTY0OWZjYTMwZmI5ZjU5MTQ5ZjNjMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJUQUxLX0FMT1RfIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgxNTBiNDJlNjQ5NzEzNzIxN2Q1ZDhmNTY1MDNmOThkOGY1NDljYjAzNGZiZWFlNmZkZDU0MzE1NzA1MThlMzgiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ\u003d\u003d",
+							"signature": "Br24LNR9S2GaiyBXBaUi7GLAgSGnUpXQ2T58zdD54JRVee1Fa0QwdQw3EE8+ZrkTaxyksFg+VAm+FyRAxiV3H5iAsHfnRSJlO/Pv4X/Fy3BTdbmkCHmnESa/kjoUmPHO6OfPWqegE2zrCHi4dKyCzhc0hP+eXejAW0WY91mS+Tm+NAKovNslZ1CA9Csdh01+WsrOGYvon7dScZ/Vdtofy/EuET5f2VTXfb8GvF68zVblc60psRAa1Tsi5tKKf5PaR9O8qLiZImCKyLSEx76r6KqtE5PX+ZGP/NrZNoF54uV1TmXNKs18Hf4Itrmd4nq1WbHt7nQngupmweKcaarKIqp/XrKgHnoxjeTrwgTrkxkaF/VNruXCTYz4auAzJR1K5Vn5mIs/27qM8Q+KdnQBICiBnGC6Xd9Z8ZoJJNR470hRvH+YX1csy5S3VvpJgupR1aTb0L9ukQgut7J/i7gj0ukTSjlEQUAoTEftd1ejYmN+p2h4jxUYo06cOPBtrMltsTpGbBtxT0X5IxH9RdkEGAKFjhftoC12icupJosPjRwKWLOtA6rPtjXKiM+bagjXvcb8lNjbhh7NSZQhVmxk+LAmLS6BG1wQdjLahjuxVizIdfw0PozKTWlxaP4F+Ngh0e0sU9Cet43wO2Y466ZRviL8ZndorFTmyqo4VhdIa2Q\u003d"
+						}
+					]
+				}
+			}
+		},
+	},
+]
